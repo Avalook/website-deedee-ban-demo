@@ -1,0 +1,57 @@
+---
+import { render } from 'astro:content';
+import Site from '../layouts/Site.astro';
+import Comments from './Comments.astro';
+import { entryPath, getData, previewPath } from '../lib/content';
+import { blogPostingLd, breadcrumbLd, seoDescription, seoTitle } from '../lib/seo.mjs';
+import { pagePath, withBase } from '../lib/urls.mjs';
+
+const { item, alternate, preview = false } = Astro.props;
+const { data } = item;
+const lang = data.lang;
+const site = await getData('site');
+const news = await getData('news');
+const { Content } = await render(item);
+const path = preview ? previewPath('posts', data) : entryPath('posts', data);
+const description = seoDescription(data, item.body ?? '', site.siteName);
+const alternates = preview ? {} : { [lang]: path, ...(alternate ? { [alternate.data.lang]: entryPath('posts', alternate.data) } : {}) };
+const newsPath = pagePath(lang, 'news');
+const jsonLd = preview ? [] : [
+  blogPostingLd({ data, path, site, description }),
+  breadcrumbLd([
+    { name: lang === 'vi' ? 'Trang chủ' : 'Home', path: pagePath(lang) },
+    { name: news[lang].title, path: newsPath },
+    { name: data.title, path },
+  ]),
+];
+const dateText = new Intl.DateTimeFormat(lang === 'vi' ? 'vi-VN' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${data.date}T00:00:00Z`));
+---
+<Site
+  lang={lang}
+  title={seoTitle(data)}
+  description={description}
+  path={path}
+  alternates={alternates}
+  ogImage={data.ogImage ?? data.cover}
+  ogType="article"
+  noindex={preview}
+  jsonLd={jsonLd}
+  navKey="news"
+>
+  <article class="section">
+    <div class="container article">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href={withBase(pagePath(lang))}>{lang === 'vi' ? 'Trang chủ' : 'Home'}</a> /
+        <a href={withBase(newsPath)}>{news[lang].title}</a>
+      </nav>
+      <h1>{data.title}</h1>
+      <p class="meta"><time datetime={data.date}>{dateText}</time>{preview && ` · ${data.status}`}</p>
+      {data.categories.length > 0 && <ul class="chips">{data.categories.map((name) => <li>{name}</li>)}</ul>}
+      <img class="cover" src={withBase(data.cover.src)} alt={data.cover.alt} fetchpriority="high" decoding="async" />
+      <div class="prose"><Content /></div>
+      {data.tags.length > 0 && <ul class="chips" aria-label="Tags">{data.tags.map((name) => <li>#{name}</li>)}</ul>}
+      {!preview && <Comments lang={lang} path={path} />}
+      <p><a class="button button--ghost" href={withBase(newsPath)}>&larr; {news[lang].title}</a></p>
+    </div>
+  </article>
+</Site>

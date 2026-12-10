@@ -1,0 +1,33 @@
+---
+import Site from '../layouts/Site.astro';
+import Team from '../components/Team.astro';
+import { getData } from '../lib/content';
+import { pagePath, withBase } from '../lib/urls.mjs';
+
+const { lang } = Astro.props;
+const [page, studio, site] = await Promise.all([getData('contact'), getData('studio'), getData('site')]);
+const t = page[lang];
+---
+<Site lang={lang} route="contact-us" title={t.title} description={t.description} navKey="contact-us">
+  <section class="section">
+    <div class="container split">
+      <div class="stack">
+        <h1>{t.heading} <span class="accent">{t.highlight}</span></h1>
+        <p>{t.intro}</p>
+        <p>
+          <a class="button" href={withBase(pagePath(lang, 'contact-short-form'))}>{t.short}</a>
+          <a class="button button--ghost" href={withBase(pagePath(lang, 'contact-long-form'))}>{t.long}</a>
+        </p>
+        <p class="meta">{t.consent.replace(/^\*+\s*/, '')}</p>
+        <p><a href={`mailto:${site.email}`}>{site.email}</a> · <a href={`tel:${site.phone.replace(/[^+\d]/g, '')}`}>{site.phone}</a></p>
+      </div>
+      <img src={withBase(page.hero.src)} alt={page.hero.alt} fetchpriority="high" decoding="async" width="640" height="640" />
+    </div>
+  </section>
+  <section class="section section--lilac">
+    <div class="container">
+      <div class="section__head"><h2>{studio[lang].teamHeading}</h2></div>
+      <Team team={studio[lang].team} />
+    </div>
+  </section>
+</Site>

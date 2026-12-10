@@ -1,7 +1,10 @@
 ---
 import EntryPage from '../../components/EntryPage.astro';
-import { entryPages } from '../../lib/content';
+import Redirect from '../../components/Redirect.astro';
+import { aliasPages, entryPages } from '../../lib/content';
 
-export const getStaticPaths = () => entryPages('posts', 'vi');
+export async function getStaticPaths() {
+  return [...await entryPages('posts', 'vi'), ...await aliasPages('posts', 'vi')];
+}
 ---
-<EntryPage {...Astro.props} />
+{Astro.props.to ? <Redirect to={Astro.props.to} /> : <EntryPage {...Astro.props} />}

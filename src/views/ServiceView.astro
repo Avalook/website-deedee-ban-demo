@@ -1,0 +1,41 @@
+---
+import Site from '../layouts/Site.astro';
+import { getData } from '../lib/content';
+import { pagePath, withBase } from '../lib/urls.mjs';
+
+const { lang } = Astro.props;
+const page = await getData('service');
+const t = page[lang];
+const contact = lang === 'vi' ? 'Liên hệ DeeDee' : 'Contact DeeDee';
+---
+<Site lang={lang} route="service" title={t.title} description={t.description} navKey="careers">
+  <section class="section">
+    <div class="container section__head">
+      <h1>{t.title}</h1>
+      <p>{t.intro}</p>
+    </div>
+    <div class="container stack">
+      {t.groups.map((group) => (
+        <section class="section--lilac" style="padding:32px;margin-block:24px" aria-label={group.heading}>
+          <h2 class="center">{group.heading}</h2>
+          <div class="icons">
+            {group.items.map((item) => (
+              <div><img src={withBase(item.image.src)} alt={item.image.alt} loading="lazy" decoding="async" width="110" height="110" /><h3>{item.label}</h3></div>
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+  </section>
+  <section class="section">
+    <div class="container stack">
+      {t.values.map((value, index) => (
+        <div class="split" style={index % 2 ? 'direction:rtl' : undefined}>
+          <div class="stack" style="direction:ltr"><h2>{value.heading}</h2><p>{value.body}</p></div>
+          <img style="direction:ltr" src={withBase(value.image.src)} alt={value.image.alt} loading="lazy" decoding="async" width="640" height="480" />
+        </div>
+      ))}
+      <p class="center"><a class="button" href={withBase(pagePath(lang, 'contact-us'))}>{contact}</a></p>
+    </div>
+  </section>
+</Site>

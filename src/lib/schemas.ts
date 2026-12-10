@@ -136,6 +136,7 @@ const newsText = z.object({
   more: text,
   read: text,
   empty: text,
+  all: text,
 });
 export const newsSchema = z.object({ vi: newsText, en: newsText });
 
@@ -146,6 +147,8 @@ const studioText = z.object({
   about: text,
   clientsHeading: text,
   clientsIntro: text,
+  clientsImage: image,
+  awardsImage: image,
   awardsHeading: text,
   teamHeading: text,
   team: z.array(z.object({ name: text, role: text, image })),
@@ -218,7 +221,6 @@ export const formsSchema = z.object({
   long: perLanguage(formText),
 });
 
-const privacyText = z.object({ title: text, description: optionalText, heading: text, body: text });
-export const privacySchema = z.object({ vi: privacyText, en: privacyText });
+export const privacySchema = z.object({ title: text, description: optionalText });
 
 export type SiteData = z.infer<typeof siteSchema>;

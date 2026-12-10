@@ -1,0 +1,42 @@
+---
+import Site from '../layouts/Site.astro';
+import Team from '../components/Team.astro';
+import { getData } from '../lib/content';
+import { pagePath, withBase } from '../lib/urls.mjs';
+
+const { lang } = Astro.props;
+const [page, awards] = await Promise.all([getData('studio'), getData('awards')]);
+const t = page[lang];
+const contact = lang === 'vi' ? 'Liên hệ DeeDee' : 'Contact DeeDee';
+---
+<Site lang={lang} route="studio" title={t.title} description={t.description} navKey="careers">
+  <section class="section">
+    <div class="container section__head">
+      <h1>{t.aboutHeading}</h1>
+      {t.about.split('\n\n').map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+  </section>
+  <section class="section section--lilac">
+    <div class="container split">
+      <div class="stack"><h2>{t.clientsHeading}</h2><p>{t.clientsIntro}</p></div>
+      <img src={withBase(t.clientsImage.src)} alt={t.clientsImage.alt} loading="lazy" decoding="async" width="800" height="600" />
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="section__head"><h2>{t.awardsHeading}</h2></div>
+      <div class="laurels">
+        {awards.items.map((award) => (
+          <figure><img src={withBase(award.image.src)} alt={award.image.alt} loading="lazy" decoding="async" width="150" height="150" /></figure>
+        ))}
+      </div>
+    </div>
+  </section>
+  <section class="section section--lilac">
+    <div class="container">
+      <div class="section__head"><h2>{t.teamHeading}</h2></div>
+      <Team team={t.team} />
+      <p class="center" style="margin-top:32px"><a class="button" href={withBase(pagePath(lang, 'contact-us'))}>{contact}</a></p>
+    </div>
+  </section>
+</Site>

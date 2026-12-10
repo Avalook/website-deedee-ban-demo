@@ -1,0 +1,40 @@
+---
+import Site from '../layouts/Site.astro';
+import { entryPath, getData, listPublished } from '../lib/content';
+import { withBase } from '../lib/urls.mjs';
+
+const { lang } = Astro.props;
+const page = await getData('news');
+const t = page[lang];
+const posts = await listPublished('posts', lang);
+const dateFormat = new Intl.DateTimeFormat(lang === 'vi' ? 'vi-VN' : 'en-GB', { dateStyle: 'medium', timeZone: 'UTC' });
+---
+<Site lang={lang} route="news" title={t.title} description={t.description} navKey="news">
+  <section class="section">
+    <div class="container">
+      <div class="section__head"><h1>{t.heading}</h1></div>
+      <div data-filter data-step="12">
+        <div class="tabs" role="tablist">
+          <button type="button" role="tab" data-tab="all" aria-selected="true">{t.all}</button>
+          {t.tabs.map((tab) => <button type="button" role="tab" data-tab={tab.category} aria-selected="false">{tab.label}</button>)}
+        </div>
+        {posts.length === 0 && <p class="center">{t.empty}</p>}
+        <div class="grid grid--3">
+          {posts.map(({ data }) => (
+            <article class="card" data-item data-cats={data.categories.join('|')}>
+              <a href={withBase(entryPath('posts', data))}>
+                <img class="thumb" src={withBase(data.cover.src)} alt={data.cover.alt} loading="lazy" decoding="async" width="600" height="375" />
+                <div class="body">
+                  <span class="meta"><time datetime={data.date}>{dateFormat.format(new Date(`${data.date}T00:00:00Z`))}</time></span>
+                  <h3>{data.title}</h3>
+                  <span class="more">{t.read}</span>
+                </div>
+              </a>
+            </article>
+          ))}
+        </div>
+        <p class="center" style="margin-top:32px"><button class="button" type="button" data-more hidden>{t.more}</button></p>
+      </div>
+    </div>
+  </section>
+</Site>

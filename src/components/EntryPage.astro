@@ -1,25 +1,7 @@
 ---
-import { render } from 'astro:content';
-import Site from '../layouts/Site.astro';
-import { entryPath } from '../lib/content';
-import { withBase } from '../lib/urls.mjs';
+import PostPage from './PostPage.astro';
+import ProjectPage from './ProjectPage.astro';
 
-const { item, alternate, type, preview } = Astro.props;
-const { data } = item;
-const { Content } = await render(item);
+const { type } = Astro.props;
 ---
-<Site
-  lang={data.lang}
-  title={data.title}
-  description={data.description}
-  alternate={alternate && entryPath(type, alternate.data)}
-  noindex={preview}
->
-  <article>
-    {preview && <p>{data.lang === 'vi' ? 'Bản xem trước' : 'Preview'} · {data.status}</p>}
-    <h1>{data.title}</h1>
-    <time datetime={data.date}>{new Intl.DateTimeFormat(data.lang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(data.date))}</time>
-    <img src={withBase(data.cover.src)} alt={data.cover.alt} loading="lazy" />
-    <div class="entry-copy"><Content /></div>
-  </article>
-</Site>
+{type === 'posts' ? <PostPage {...Astro.props} /> : <ProjectPage {...Astro.props} />}

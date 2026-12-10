@@ -1,0 +1,32 @@
+---
+import Site from '../layouts/Site.astro';
+import { entryPath, getData, listPublished } from '../lib/content';
+import { pagePath, withBase } from '../lib/urls.mjs';
+
+const { lang } = Astro.props;
+const page = await getData('careers');
+const t = page[lang];
+const posts = (await listPublished('posts', lang)).filter(({ data }) => data.categories.some((name) => ['Hoạt động', 'Activities'].includes(name))).slice(0, 6);
+---
+<Site lang={lang} route="careers" title={t.title} description={t.description} navKey="careers">
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <h1>{t.heading}</h1>
+        <p>{t.intro}</p>
+        <a class="button" href={withBase(t.contact.href.startsWith('/') && lang === 'en' && !t.contact.href.startsWith('/en/') ? `/en${t.contact.href}` : t.contact.href)}>{t.contact.label}</a>
+      </div>
+      <div class="grid grid--3">
+        {posts.map(({ data }) => (
+          <article class="card">
+            <a href={withBase(entryPath('posts', data))}>
+              <img class="thumb" src={withBase(data.cover.src)} alt={data.cover.alt} loading="lazy" decoding="async" width="600" height="375" />
+              <div class="body"><h3>{data.title}</h3><span class="more">{t.more}</span></div>
+            </a>
+          </article>
+        ))}
+      </div>
+      <p class="center" style="margin-top:32px"><a class="button button--ghost" href={withBase(pagePath(lang, 'news'))}>{t.more}</a></p>
+    </div>
+  </section>
+</Site>

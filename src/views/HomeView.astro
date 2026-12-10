@@ -1,0 +1,127 @@
+---
+import Site from '../layouts/Site.astro';
+import { entryPath, getData, listPublished } from '../lib/content';
+import { organizationLd } from '../lib/seo.mjs';
+import { pagePath, withBase } from '../lib/urls.mjs';
+
+const { lang } = Astro.props;
+const [site, home, partners, awards] = await Promise.all([getData('site'), getData('home'), getData('partners'), getData('awards')]);
+const t = home[lang];
+const news = (await listPublished('posts', lang)).slice(0, 3);
+const featured = (await listPublished('projects', lang)).filter(({ data }) => data.featured).slice(0, 6);
+const quotes = t.testimonials;
+const localized = (href: string) => (href.startsWith('/') && lang === 'en' && !href.startsWith('/en/') ? `/en${href}` : href);
+---
+<Site lang={lang} route="" title={t.title} description={t.description} jsonLd={[organizationLd(site, lang)]} navKey="home">
+  <section class="hero" aria-labelledby="hero-title">
+    <img src={withBase(home.heroImage.src)} alt={home.heroImage.alt} fetchpriority="high" decoding="async" />
+    {home.heroVideo && <video muted loop playsinline preload="none" data-src={withBase(home.heroVideo)} poster={withBase(home.heroImage.src)} aria-hidden="true" tabindex="-1"></video>}
+    <div class="container copy">
+      <div class="inner">
+        <h1 id="hero-title">{t.heroTitle}</h1>
+        <p>{t.heroSubtitle}</p>
+        <div class="actions">
+          <a class="button" href={withBase(pagePath(lang, 'contact-short-form'))}>{t.heroShort}</a>
+          <a class="button button--ghost" href={withBase(pagePath(lang, 'contact-long-form'))}>{t.heroLong}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--flat" aria-labelledby="partners-title">
+    <div class="container section__head"><h2 id="partners-title">{t.partnersTitle}</h2></div>
+    <div class="marquee">
+      <div class="track">
+        {[0, 1].map((copy) => partners.items.map((partner) => (
+          <img src={withBase(partner.image.src)} alt={copy === 0 ? partner.image.alt : ''} loading="lazy" decoding="async" height="68" aria-hidden={copy === 1 ? 'true' : undefined} />
+        )))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--lilac" aria-labelledby="quotes-title">
+    <div class="container">
+      <div class="section__head"><h2 id="quotes-title">{lang === 'vi' ? 'Khách hàng nói gì về DeeDee' : 'What clients say about DeeDee'}</h2></div>
+      <div class="grid grid--3">
+        {quotes.map((quote) => (
+          <figure class="quote" style="margin:0">
+            <blockquote><p>{quote.quote}</p></blockquote>
+            <figcaption><cite>{quote.name}</cite><span class="role">{quote.role}</span></figcaption>
+          </figure>
+        ))}
+      </div>
+      <p class="center" style="margin-top:32px"><a class="button" href={withBase(pagePath(lang, 'testimonials'))}>{t.more}</a></p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section__head">
+        <h2 id="services-title">{t.servicesTitle}</h2>
+        <p>{t.servicesText}</p>
+      </div>
+      <div class="grid grid--4">
+        {t.services.map((tile) => (
+          <a class="tile" href={withBase(localized(tile.href))}>
+            <img src={withBase(tile.image.src)} alt={tile.image.alt} loading="lazy" decoding="async" width="400" height="400" />
+            <h3>{tile.label}</h3>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {featured.length > 0 && (
+    <section class="section" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section__head"><h2 id="featured-title">{t.featuredTitle}</h2></div>
+        <div class="grid grid--3">
+          {featured.map(({ data }) => (
+            <article class="card">
+              <a href={withBase(entryPath('projects', data))}>
+                <img class="thumb" src={withBase(data.cover.src)} alt={data.cover.alt} loading="lazy" decoding="async" width="600" height="375" />
+                <div class="body"><h3>{data.title}</h3><span class="meta">{data.clients.join(', ')}</span></div>
+              </a>
+            </article>
+          ))}
+        </div>
+        <p class="center" style="margin-top:32px"><a class="button" href={withBase(pagePath(lang, 'our-work'))}>{t.more}</a></p>
+      </div>
+    </section>
+  )}
+
+  <section class="section section--lilac" aria-labelledby="awards-title">
+    <div class="container">
+      <div class="section__head"><h2 id="awards-title">{t.awardsTitle}</h2></div>
+      <div class="laurels">
+        {awards.items.map((award) => (
+          <figure><img src={withBase(award.image.src)} alt={award.image.alt} loading="lazy" decoding="async" width="150" height="150" /></figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section__head"><h2 id="news-title">{t.newsTitle}</h2></div>
+      <div class="grid grid--3">
+        {news.map(({ data }) => (
+          <article class="card">
+            <a href={withBase(entryPath('posts', data))}>
+              <img class="thumb" src={withBase(data.cover.src)} alt={data.cover.alt} loading="lazy" decoding="async" width="600" height="375" />
+              <div class="body"><h3>{data.title}</h3><span class="more">{t.more}</span></div>
+            </a>
+          </article>
+        ))}
+      </div>
+      <p class="center" style="margin-top:32px"><a class="button" href={withBase(pagePath(lang, 'news'))}>{t.more}</a></p>
+    </div>
+  </section>
+
+  <section class="section center" aria-labelledby="cta-title">
+    <div class="container stack">
+      <h2 id="cta-title">{t.contactTitle}</h2>
+      <a class="button" href={withBase(pagePath(lang, 'contact-us'))}>{t.contactButton}</a>
+    </div>
+  </section>
+</Site>

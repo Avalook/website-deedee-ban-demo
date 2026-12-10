@@ -1,0 +1,18 @@
+---
+const { lang, path } = Astro.props;
+const t = lang === 'vi'
+  ? { title: 'Bình luận', name: 'Tên của bạn', body: 'Nội dung bình luận', post: 'Đăng bình luận', none: 'Chưa có bình luận.' }
+  : { title: 'Comments', name: 'Your name', body: 'Your comment', post: 'Post comment', none: 'No comments yet.' };
+---
+<section class="stack" data-comments data-post-path={path} data-lang={lang} aria-labelledby="comments-title">
+  <h2 id="comments-title">{t.title}</h2>
+  <div data-comment-list aria-live="polite"><p>{t.none}</p></div>
+  <form class="form" data-comment-form novalidate>
+    <label>{t.name}<input name="name" maxlength="80" autocomplete="name" required /></label>
+    <label>{t.body}<textarea name="body" rows="4" maxlength="2000" required></textarea></label>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <p class="notice" data-comment-notice role="status" hidden></p>
+    <button class="button" type="submit">{t.post}</button>
+  </form>
+</section>
+<script>import '../scripts/comments.js';</script>

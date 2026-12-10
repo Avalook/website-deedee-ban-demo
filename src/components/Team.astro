@@ -1,0 +1,14 @@
+---
+import { withBase } from '../lib/urls.mjs';
+
+const { team } = Astro.props;
+---
+<div class="team">
+  {team.map((person) => (
+    <div class="person">
+      <img src={withBase(person.image.src)} alt={person.image.alt} loading="lazy" decoding="async" width="320" height="320" />
+      <h3>{person.name}</h3>
+      <p>{person.role}</p>
+    </div>
+  ))}
+</div>

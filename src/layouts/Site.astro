@@ -1,32 +1,127 @@
 ---
-import { withBase, pagePath } from '../lib/urls.mjs';
+import '../styles/site.css';
+import { getData } from '../lib/content';
+import { absoluteUrl, pagePath, withBase } from '../lib/urls.mjs';
+import { analyticsSnippet } from '../lib/integrations.mjs';
 
-const { lang, title, description, alternate, noindex } = Astro.props;
+interface Props {
+  lang: 'vi' | 'en';
+  title: string;
+  description?: string;
+  /** Route without language prefix, e.g. 'our-work' or '' for home. Used for canonical and the language switch. */
+  route?: string;
+  /** Full path of this page including /en/, for pages that are not simple routes (posts, projects). */
+  path?: string;
+  /** Paths of the translations that really exist. */
+  alternates?: { vi?: string; en?: string };
+  ogImage?: { src: string; alt: string } | null;
+  ogType?: 'website' | 'article';
+  noindex?: boolean;
+  jsonLd?: object[];
+  navKey?: string;
+  bare?: boolean;
+}
+
+const { lang, title, description = '', route, noindex = false, jsonLd = [], navKey = '', ogType = 'website', bare = false } = Astro.props;
+const site = await getData('site');
 const other = lang === 'vi' ? 'en' : 'vi';
+const path = Astro.props.path ?? pagePath(lang, route ?? '');
+const alternates = Astro.props.alternates ?? (route === undefined ? {} : { vi: pagePath('vi', route), en: pagePath('en', route) });
+const switchTo = alternates[other] ?? pagePath(other);
+const text = site[lang];
+const fullTitle = route === '' ? title : `${title} | ${site.siteName}`;
+const og = Astro.props.ogImage ?? site.defaultOgImage;
+const nav = site.nav.map((item) => ({
+  ...item,
+  label: item[lang],
+  href: withBase(pagePath(lang, item.path)),
+  children: item.children.map((child) => ({ label: child[lang], href: withBase(pagePath(lang, child.path)) })),
+}));
 ---
 <!doctype html>
 <html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title} | DeeDee Animation Studio</title>
+    <title>{fullTitle}</title>
     {description && <meta name="description" content={description} />}
-    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    {noindex
+      ? <meta name="robots" content="noindex, nofollow" />
+      : <link rel="canonical" href={absoluteUrl(path)} />}
+    {!noindex && Object.entries(alternates).map(([code, href]) => <link rel="alternate" hreflang={code} href={absoluteUrl(href)} />)}
+    {!noindex && alternates.vi && <link rel="alternate" hreflang="x-default" href={absoluteUrl(alternates.vi)} />}
+    <meta property="og:site_name" content={site.siteName} />
+    <meta property="og:title" content={fullTitle} />
+    {description && <meta property="og:description" content={description} />}
+    <meta property="og:type" content={ogType} />
+    <meta property="og:url" content={absoluteUrl(path)} />
+    <meta property="og:locale" content={lang === 'vi' ? 'vi_VN' : 'en_US'} />
+    <meta property="og:image" content={absoluteUrl(og.src)} />
+    <meta property="og:image:alt" content={og.alt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    {description && <meta name="twitter:description" content={description} />}
+    <meta name="twitter:image" content={absoluteUrl(og.src)} />
+    <link rel="icon" href={withBase(site.mascot.src)} />
+    <script is:inline set:html={analyticsSnippet(site.clarityId)} data-analytics></script>
+    {jsonLd.map((block) => <script type="application/ld+json" set:html={JSON.stringify(block).replace(/</g, '\\u003c')} />)}
   </head>
   <body>
-    <header>
-      <a href={withBase(pagePath(lang))}>DeeDee Animation Studio</a>
-      <a href={withBase(alternate ?? pagePath(other))} lang={other} hreflang={other}>
-        {other === 'en' ? 'English' : 'Tiếng Việt'}
-      </a>
+    <a class="skip" href="#main">{text.skip}</a>
+    {Astro.props.noindex && <div class="preview-banner">{lang === 'vi' ? 'Bản xem trước - chưa xuất bản' : 'Preview - not published'}</div>}
+    <header class={route === '' ? 'site-header overlay' : 'site-header'}>
+      <div class="container bar">
+        <a class="brand" href={withBase(pagePath(lang))}><img src={withBase(site.logo.src)} alt={site.logo.alt} width="170" height="48" /></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-menu-button>
+          <i></i><i></i><i></i>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Menu" data-nav>
+          <ul>
+            {nav.map((item) => (
+              <li class={item.children.length ? 'has-sub' : undefined}>
+                <a href={item.href} aria-current={item.key === navKey ? 'page' : undefined}>{item.label}</a>
+                {item.children.length > 0 && (
+                  <ul class="sub">{item.children.map((child) => <li><a href={child.href}>{child.label}</a></li>)}</ul>
+                )}
+              </li>
+            ))}
+          </ul>
+          <a class="lang-switch" href={withBase(switchTo)} lang={other} hreflang={other}>{other.toUpperCase()}</a>
+        </nav>
+      </div>
     </header>
     <main id="main"><slot /></main>
+    {!bare && (
+      <footer class="site-footer">
+        <div class="container">
+          <div class="footer-top">
+            <a href={withBase(pagePath(lang))}><img src={withBase(site.footerLogo.src)} alt={site.footerLogo.alt} width="400" height="86" loading="lazy" /></a>
+            <ul class="footer-nav">
+              {nav.map((item) => <li><a href={item.href} aria-current={item.key === navKey ? 'page' : undefined}>{item.label}</a></li>)}
+            </ul>
+          </div>
+          <div class="footer-mid">
+            <address>
+              <a href={`tel:${site.phone.replace(/[^+\d]/g, '')}`}>{site.phone}</a>
+              {text.offices.map((office) => <span>{office}</span>)}
+              <a href={`mailto:${site.email}`}>{site.email}</a>
+            </address>
+            <img class="mascot" src={withBase(site.mascot.src)} alt={site.mascot.alt} width="150" height="150" loading="lazy" />
+          </div>
+          <div class="footer-bottom">
+            <div>
+              <p>{text.copyright}</p>
+              <a href={withBase(pagePath(lang, 'privacy-policy'))}>{text.privacy}</a>
+            </div>
+            <ul class="social">
+              {site.social.map((item) => (
+                <li><a href={item.url} rel="noopener noreferrer" target="_blank" aria-label={item.name}><img src={withBase(item.icon)} alt="" width="34" height="34" loading="lazy" /></a></li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </footer>
+    )}
+    <script>import '../scripts/ui.js';</script>
   </body>
 </html>
-<style is:global>
-  * { box-sizing: border-box; }
-  body { margin: 0; font: 1rem/1.6 system-ui, sans-serif; color: #272727; }
-  header { padding: 1rem; display: flex; gap: 1rem; flex-wrap: wrap; justify-content: space-between; background: #f4f4f4; }
-  main { max-width: 860px; margin: auto; padding: 2rem 1.25rem; }
-  img { display: block; max-width: 100%; height: auto; }
-</style>

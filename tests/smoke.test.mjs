@@ -34,7 +34,7 @@ function* localReferences(element) {
       }
     }
     if (attribute === 'style') yield* [...value.matchAll(cssUrls)].map((match) => match[2]);
-    if (attribute === 'content' && /^(og|twitter):(?:image|video)/.test(attributes.property ?? attributes.name ?? '')) {
+    if (attribute === 'content' && /^(og|twitter):(?:image|video)(?!:alt)/.test(attributes.property ?? attributes.name ?? '')) {
       yield value;
     }
   }

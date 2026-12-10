@@ -1,0 +1,16 @@
+---
+import Site from '../layouts/Site.astro';
+import { pagePath, withBase } from '../lib/urls.mjs';
+---
+<Site lang="vi" title="Không tìm thấy trang" noindex navKey="">
+  <section class="section center">
+    <div class="container stack">
+      <h1>404</h1>
+      <p>Trang bạn tìm không tồn tại. / This page does not exist.</p>
+      <p>
+        <a class="button" href={withBase(pagePath('vi'))}>Trang chủ</a>
+        <a class="button button--ghost" href={withBase(pagePath('en'))}>Home (EN)</a>
+      </p>
+    </div>
+  </section>
+</Site>

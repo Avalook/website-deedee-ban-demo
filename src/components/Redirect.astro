@@ -1,0 +1,16 @@
+---
+import { absoluteUrl, withBase } from '../lib/urls.mjs';
+
+const { to } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={absoluteUrl(to)} />
+    <meta http-equiv="refresh" content={`0; url=${withBase(to)}`} />
+  </head>
+  <body><p><a href={withBase(to)}>{withBase(to)}</a></p></body>
+</html>

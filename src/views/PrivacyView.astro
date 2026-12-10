@@ -1,0 +1,17 @@
+---
+import { getEntry, render } from 'astro:content';
+import Site from '../layouts/Site.astro';
+
+const { lang } = Astro.props;
+const entry = await getEntry('privacy', `${lang}.md`);
+if (!entry) throw new Error(`content/pages/privacy-policy/${lang}.md is missing`);
+const { Content } = await render(entry);
+---
+<Site lang={lang} route="privacy-policy" title={entry.data.title} description={entry.data.description}>
+  <section class="section">
+    <div class="container article">
+      <h1>{entry.data.title}</h1>
+      <div class="prose"><Content /></div>
+    </div>
+  </section>
+</Site>

@@ -1,0 +1,35 @@
+---
+import CareersView from '../views/CareersView.astro';
+import ContactView from '../views/ContactView.astro';
+import FormView from '../views/FormView.astro';
+import HomeView from '../views/HomeView.astro';
+import NewsView from '../views/NewsView.astro';
+import OurWorkView from '../views/OurWorkView.astro';
+import PrivacyView from '../views/PrivacyView.astro';
+import ServiceView from '../views/ServiceView.astro';
+import StudioView from '../views/StudioView.astro';
+import TestimonialsView from '../views/TestimonialsView.astro';
+import Redirect from '../components/Redirect.astro';
+import { pagePath } from '../lib/urls.mjs';
+
+// Every fixed page exists in both languages. "aboutus" shows the studio page; "carrers" is an old spelling that redirects.
+export function getStaticPaths() {
+  const routes = ['', 'our-work', 'news', 'testimonials', 'contact-us', 'contact-short-form', 'contact-long-form',
+    'careers', 'service', 'studio', 'aboutus', 'privacy-policy', 'carrers'];
+  return (['vi', 'en'] as const).flatMap((lang) => routes.map((route) => ({
+    params: { page: pagePath(lang, route).replace(/^\/|\/$/g, '') || undefined },
+    props: { lang, route },
+  })));
+}
+
+const { lang, route } = Astro.props;
+const views = {
+  '': HomeView, 'our-work': OurWorkView, news: NewsView, testimonials: TestimonialsView, 'contact-us': ContactView,
+  careers: CareersView, service: ServiceView, studio: StudioView, aboutus: StudioView, 'privacy-policy': PrivacyView,
+};
+const View = views[route as keyof typeof views];
+---
+{route === 'carrers' && <Redirect to={pagePath(lang, 'careers')} />}
+{route === 'contact-short-form' && <FormView lang={lang} kind="short" />}
+{route === 'contact-long-form' && <FormView lang={lang} kind="long" />}
+{View && <View lang={lang} />}

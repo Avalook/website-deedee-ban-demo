@@ -54,7 +54,11 @@ async function serveRequest(request, response, dist, base) {
         await file.close();
         response.end();
       } else {
-        file.createReadStream().on('error', (error) => response.destroy(error)).pipe(response);
+        const stream = file.createReadStream();
+        stream.on('error', (error) => response.destroy(error));
+        // A browser may drop a large video mid-download; close the file then, or Node aborts on the leaked handle.
+        response.on('close', () => stream.destroy());
+        stream.pipe(response);
       }
       return;
     } catch (error) {

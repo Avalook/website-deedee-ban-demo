@@ -1,0 +1,40 @@
+---
+import Site from '../layouts/Site.astro';
+import { getData } from '../lib/content';
+import { pagePath } from '../lib/urls.mjs';
+
+const { lang, kind } = Astro.props;
+const [forms, contact] = await Promise.all([getData('forms'), getData('contact')]);
+const form = forms[kind][lang];
+const route = kind === 'short' ? 'contact-short-form' : 'contact-long-form';
+---
+<Site lang={lang} route={route} title={form.title} description={form.description || contact[lang].description} navKey="contact-us">
+  <section class="section">
+    <div class="container">
+      <div class="section__head"><h1>{form.heading}</h1></div>
+      <form class="form" data-contact-form data-lang={lang} data-label={form.title} data-path={pagePath(lang, route)} novalidate>
+        {form.fields.map((field) => (
+          <label>
+            <span>{field.label}{field.required && <span class="req" aria-hidden="true"> *</span>}</span>
+            {field.type === 'select' ? (
+              <select name={field.key} data-label={field.label} required={field.required}>
+                <option value="">{lang === 'vi' ? '-- Chọn --' : '-- Select --'}</option>
+                {field.options.map((option) => <option value={option}>{option}</option>)}
+              </select>
+            ) : field.type === 'textarea' ? (
+              <textarea name={field.key} data-label={field.label} rows="5" maxlength="4000" required={field.required}></textarea>
+            ) : (
+              <input name={field.key} data-label={field.label} type={field.type} required={field.required} maxlength="300" autocomplete={field.type === 'email' ? 'email' : field.type === 'tel' ? 'tel' : 'off'} />
+            )}
+            <span class="error" data-error={field.key} aria-live="polite"></span>
+          </label>
+        ))}
+        <input class="hp" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <p class="notice" data-form-notice role="status" hidden></p>
+        <p><button class="button" type="submit">{form.submit}</button></p>
+        <p class="meta">{contact[lang].consent.replace(/^\*+\s*/, '')}</p>
+      </form>
+    </div>
+  </section>
+</Site>
+<script>import '../scripts/forms.js';</script>

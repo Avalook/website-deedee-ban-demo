@@ -1,0 +1,32 @@
+---
+import Site from '../layouts/Site.astro';
+import { getData } from '../lib/content';
+import { pagePath, withBase } from '../lib/urls.mjs';
+
+const { lang } = Astro.props;
+const page = await getData('testimonials');
+const t = page[lang];
+---
+<Site lang={lang} route="testimonials" title={t.title} description={t.description} navKey="testimonials">
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">{t.eyebrow}</p>
+        <h1>{t.heading}</h1>
+      </div>
+      <div class="grid grid--2">
+        {t.items.map((item) => (
+          <figure class="quote" style="margin:0">
+            <img src={withBase(item.image.src)} alt={item.image.alt} loading="lazy" decoding="async" width="640" height="400" />
+            <blockquote><p>{item.quote}</p></blockquote>
+            <figcaption>
+              <cite>{item.name}</cite><span class="role">{item.role}</span>
+              {item.projectHref && <p style="margin-top:10px"><a href={withBase(item.projectHref)}>{item.projectLabel} &rarr;</a></p>}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      <p class="center" style="margin-top:40px"><a class="button" href={withBase(pagePath(lang, 'contact-us'))}>{t.contact}</a></p>
+    </div>
+  </section>
+</Site>
