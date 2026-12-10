@@ -38,6 +38,189 @@ components:
     fields:
       - { name: title, label: Tiêu đề trang (hiện trên tab trình duyệt và Google), type: string, required: true }
       - { name: description, label: Mô tả cho Google, type: text }
+  homeText:
+    type: object
+    fields:
+      - { name: title, label: Tiêu đề trang, type: string, required: true }
+      - { name: description, label: Mô tả cho Google, type: text }
+      - { name: heroTitle, label: Tiêu đề lớn, type: string, required: true }
+      - { name: heroSubtitle, label: Dòng phụ, type: string, required: true }
+      - { name: heroShort, label: Nút phim ngắn, type: string, required: true }
+      - { name: heroLong, label: Nút phim dài, type: string, required: true }
+      - { name: partnersTitle, label: Tiêu đề đối tác, type: string, required: true }
+      - name: testimonials
+        label: Nhận xét khách hàng
+        type: object
+        list: true
+        fields:
+          - { name: quote, label: Nội dung, type: text, required: true }
+          - { name: name, label: Tên, type: string, required: true }
+          - { name: role, label: Chức danh, type: string, required: true }
+      - { name: servicesTitle, label: Tiêu đề lĩnh vực, type: string, required: true }
+      - { name: servicesText, label: Giới thiệu lĩnh vực, type: text, required: true }
+      - name: services
+        label: Bốn lĩnh vực
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Tên, type: string, required: true }
+          - { name: href, label: Liên kết, type: string, required: true }
+          - { name: image, component: image, label: Ảnh, required: true }
+      - { name: awardsTitle, label: Tiêu đề giải thưởng, type: string, required: true }
+      - { name: newsTitle, label: Tiêu đề tin tức, type: string, required: true }
+      - { name: more, label: Chữ nút "Xem thêm", type: string, required: true }
+      - { name: featuredTitle, label: Tiêu đề dự án tiêu biểu, type: string, required: true }
+      - { name: contactTitle, label: Tiêu đề liên hệ, type: string, required: true }
+      - { name: contactButton, label: Chữ nút liên hệ, type: string, required: true }
+  ourWorkText:
+    type: object
+    fields:
+      - { name: title, label: Tiêu đề trang, type: string, required: true }
+      - { name: description, label: Mô tả cho Google, type: text }
+      - { name: highlight, label: Từ nhấn màu, type: string, required: true }
+      - { name: heading, label: Phần còn lại của tiêu đề, type: string, required: true }
+      - { name: body, label: Đoạn giới thiệu (cách đoạn bằng một dòng trống), type: text, required: true }
+      - { name: galleryTitle, label: Tiêu đề thư viện, type: string, required: true }
+      - { name: more, label: Chữ nút "Xem thêm", type: string, required: true }
+      - { name: all, label: Chữ "Tất cả", type: string, required: true }
+  newsText:
+    type: object
+    fields:
+      - { name: title, label: Tiêu đề trang, type: string, required: true }
+      - { name: description, label: Mô tả cho Google, type: text }
+      - { name: heading, label: Tiêu đề lớn, type: string, required: true }
+      - name: tabs
+        label: Các tab danh mục
+        type: object
+        list: true
+        fields:
+          - { name: category, label: Danh mục trong bài viết (phải khớp chính xác), type: string, required: true }
+          - { name: label, label: Chữ trên tab, type: string, required: true }
+      - { name: all, label: Chữ tab "Tất cả", type: string, required: true }
+      - { name: more, label: Chữ nút "Xem thêm", type: string, required: true }
+      - { name: read, label: Chữ "Xem nội dung", type: string, required: true }
+      - { name: empty, label: Chữ khi chưa có bài, type: string, required: true }
+  studioText:
+    type: object
+    fields:
+      - { name: title, label: Tiêu đề trang, type: string, required: true }
+      - { name: description, label: Mô tả cho Google, type: text }
+      - { name: aboutHeading, label: Tiêu đề phần giới thiệu, type: string, required: true }
+      - { name: about, label: Nội dung giới thiệu, type: text, required: true }
+      - { name: clientsHeading, label: Tiêu đề khách hàng, type: string, required: true }
+      - { name: clientsIntro, label: Đoạn khách hàng, type: text, required: true }
+      - { name: clientsImage, component: image, label: Ảnh khách hàng, required: true }
+      - { name: awardsHeading, label: Tiêu đề giải thưởng, type: string, required: true }
+      - { name: awardsImage, component: image, label: Ảnh giải thưởng, required: true }
+      - { name: teamHeading, label: Tiêu đề đội ngũ, type: string, required: true }
+      - name: team
+        label: Đội ngũ quản lý
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Họ tên, type: string, required: true }
+          - { name: role, label: Chức danh, type: string, required: true }
+          - { name: image, component: image, label: Ảnh, required: true }
+  serviceText:
+    type: object
+    fields:
+      - { name: title, label: Tiêu đề trang, type: string, required: true }
+      - { name: description, label: Mô tả cho Google, type: text }
+      - { name: intro, label: Đoạn giới thiệu, type: text, required: true }
+      - name: groups
+        label: Nhóm dịch vụ (Tiền kỳ, Sản xuất, Hậu kỳ)
+        type: object
+        list: true
+        fields:
+          - { name: heading, label: Tên nhóm, type: string, required: true }
+          - name: items
+            label: Dịch vụ
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Tên, type: string, required: true }
+              - { name: image, component: image, label: Biểu tượng, required: true }
+      - name: values
+        label: Giá trị cốt lõi
+        type: object
+        list: true
+        fields:
+          - { name: heading, label: Tiêu đề, type: string, required: true }
+          - { name: body, label: Nội dung, type: text, required: true }
+          - { name: image, component: image, label: Ảnh, required: true }
+  testimonialsText:
+    type: object
+    fields:
+      - { name: title, label: Tiêu đề trang, type: string, required: true }
+      - { name: description, label: Mô tả cho Google, type: text }
+      - { name: eyebrow, label: Dòng nhỏ phía trên, type: string, required: true }
+      - { name: heading, label: Tiêu đề lớn, type: string, required: true }
+      - { name: contact, label: Chữ nút liên hệ, type: string, required: true }
+      - { name: more, label: Chữ nút "Xem thêm", type: string, required: true }
+      - name: items
+        label: Nhận xét
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Tên, type: string, required: true }
+          - { name: role, label: Chức danh, type: string, required: true }
+          - { name: quote, label: Nội dung, type: text, required: true }
+          - { name: image, component: image, label: Ảnh, required: true }
+          - { name: projectLabel, label: Chữ liên kết dự án, type: string }
+          - { name: projectHref, label: Liên kết dự án (ví dụ /all-project/ten-du-an/), type: string }
+  careersText:
+    type: object
+    fields:
+      - { name: title, label: Tiêu đề trang, type: string, required: true }
+      - { name: description, label: Mô tả cho Google, type: text }
+      - { name: heading, label: Tiêu đề lớn, type: string, required: true }
+      - { name: intro, label: Đoạn giới thiệu, type: text, required: true }
+      - { name: more, label: Chữ nút "Xem thêm", type: string, required: true }
+      - name: contact
+        label: Nút gửi hồ sơ
+        type: object
+        fields:
+          - { name: label, label: Chữ trên nút, type: string, required: true }
+          - { name: href, label: Liên kết, type: string, required: true }
+  contactText:
+    type: object
+    fields:
+      - { name: title, label: Tiêu đề trang, type: string, required: true }
+      - { name: description, label: Mô tả cho Google, type: text }
+      - { name: heading, label: Tiêu đề lớn, type: string, required: true }
+      - { name: highlight, label: Từ nhấn màu, type: string, required: true }
+      - { name: intro, label: Đoạn giới thiệu, type: text, required: true }
+      - { name: short, label: Nút phim ngắn, type: string, required: true }
+      - { name: long, label: Nút phim dài, type: string, required: true }
+      - { name: consent, label: Dòng đồng ý điều khoản, type: text, required: true }
+  siteText:
+    type: object
+    fields:
+      - { name: copyright, label: Bản quyền, type: string, required: true }
+      - { name: offices, label: Văn phòng, type: string, list: true, required: true }
+      - { name: privacy, label: Chữ liên kết chính sách, type: string, required: true }
+      - { name: tagline, label: Khẩu hiệu, type: string }
+      - { name: skip, label: Chữ "Chuyển đến nội dung chính", type: string, required: true }
+  formText:
+    type: object
+    fields:
+      - { name: title, label: Tiêu đề, type: string, required: true }
+      - { name: description, label: Mô tả, type: text }
+      - { name: heading, label: Tiêu đề lớn, type: string, required: true }
+      - { name: submit, label: Chữ nút gửi, type: string, required: true }
+      - name: fields
+        label: Các ô nhập
+        type: object
+        list: true
+        fields:
+          - { name: key, label: Mã ô (không đổi), type: string, required: true }
+          - { name: label, label: Nhãn, type: string, required: true }
+          - name: type
+            label: Kiểu
+            type: select
+            options: { values: [text, email, tel, url, select, textarea] }
+          - { name: required, label: Bắt buộc, type: boolean }
+          - { name: options, label: Các lựa chọn (cho kiểu select), type: string, list: true }
 
 content:
   # ------------------------------------------------------------------ bài viết
@@ -158,45 +341,8 @@ content:
         fields:
           - { name: heroImage, component: image, label: Ảnh poster của video đầu trang, required: true }
           - { name: heroVideo, label: Video đầu trang (MP4), type: string, description: "Đường dẫn dạng /media/videos/hero.mp4" }
-          - &homeText
-            name: vi
-            label: Tiếng Việt
-            type: object
-            fields:
-              - { name: title, label: Tiêu đề trang, type: string, required: true }
-              - { name: description, label: Mô tả cho Google, type: text }
-              - { name: heroTitle, label: Tiêu đề lớn, type: string, required: true }
-              - { name: heroSubtitle, label: Dòng phụ, type: string, required: true }
-              - { name: heroShort, label: Nút phim ngắn, type: string, required: true }
-              - { name: heroLong, label: Nút phim dài, type: string, required: true }
-              - { name: partnersTitle, label: Tiêu đề đối tác, type: string, required: true }
-              - name: testimonials
-                label: Nhận xét khách hàng
-                type: object
-                list: true
-                fields:
-                  - { name: quote, label: Nội dung, type: text, required: true }
-                  - { name: name, label: Tên, type: string, required: true }
-                  - { name: role, label: Chức danh, type: string, required: true }
-              - { name: servicesTitle, label: Tiêu đề lĩnh vực, type: string, required: true }
-              - { name: servicesText, label: Giới thiệu lĩnh vực, type: text, required: true }
-              - name: services
-                label: Bốn lĩnh vực
-                type: object
-                list: true
-                fields:
-                  - { name: label, label: Tên, type: string, required: true }
-                  - { name: href, label: Liên kết, type: string, required: true }
-                  - { name: image, component: image, label: Ảnh, required: true }
-              - { name: awardsTitle, label: Tiêu đề giải thưởng, type: string, required: true }
-              - { name: newsTitle, label: Tiêu đề tin tức, type: string, required: true }
-              - { name: more, label: Chữ nút "Xem thêm", type: string, required: true }
-              - { name: featuredTitle, label: Tiêu đề dự án tiêu biểu, type: string, required: true }
-              - { name: contactTitle, label: Tiêu đề liên hệ, type: string, required: true }
-              - { name: contactButton, label: Chữ nút liên hệ, type: string, required: true }
-          - <<: *homeText
-            name: en
-            label: English
+          - { name: vi, label: Tiếng Việt, component: homeText }
+          - { name: en, label: English, component: homeText }
       - name: ourWork
         label: Trang Dự án (our-work)
         type: file
@@ -204,176 +350,48 @@ content:
         format: yaml
         fields:
           - { name: backdrop, component: image, label: Hoạ tiết nền, required: true }
-          - &ourWorkText
-            name: vi
-            label: Tiếng Việt
-            type: object
-            fields:
-              - { name: title, label: Tiêu đề trang, type: string, required: true }
-              - { name: description, label: Mô tả cho Google, type: text }
-              - { name: highlight, label: Từ nhấn màu, type: string, required: true }
-              - { name: heading, label: Phần còn lại của tiêu đề, type: string, required: true }
-              - { name: body, label: Đoạn giới thiệu (cách đoạn bằng một dòng trống), type: text, required: true }
-              - { name: galleryTitle, label: Tiêu đề thư viện, type: string, required: true }
-              - { name: more, label: Chữ nút "Xem thêm", type: string, required: true }
-              - { name: all, label: Chữ "Tất cả", type: string, required: true }
-          - <<: *ourWorkText
-            name: en
-            label: English
+          - { name: vi, label: Tiếng Việt, component: ourWorkText }
+          - { name: en, label: English, component: ourWorkText }
       - name: news
         label: Trang Tin tức
         type: file
         path: content/pages/news.yml
         format: yaml
         fields:
-          - &newsText
-            name: vi
-            label: Tiếng Việt
-            type: object
-            fields:
-              - { name: title, label: Tiêu đề trang, type: string, required: true }
-              - { name: description, label: Mô tả cho Google, type: text }
-              - { name: heading, label: Tiêu đề lớn, type: string, required: true }
-              - name: tabs
-                label: Các tab danh mục
-                type: object
-                list: true
-                fields:
-                  - { name: category, label: Danh mục trong bài viết (phải khớp chính xác), type: string, required: true }
-                  - { name: label, label: Chữ trên tab, type: string, required: true }
-              - { name: all, label: Chữ tab "Tất cả", type: string, required: true }
-              - { name: more, label: Chữ nút "Xem thêm", type: string, required: true }
-              - { name: read, label: Chữ "Xem nội dung", type: string, required: true }
-              - { name: empty, label: Chữ khi chưa có bài, type: string, required: true }
-          - <<: *newsText
-            name: en
-            label: English
+          - { name: vi, label: Tiếng Việt, component: newsText }
+          - { name: en, label: English, component: newsText }
       - name: studio
         label: Về chúng tôi (studio / aboutus)
         type: file
         path: content/pages/studio.yml
         format: yaml
         fields:
-          - &studioText
-            name: vi
-            label: Tiếng Việt
-            type: object
-            fields:
-              - { name: title, label: Tiêu đề trang, type: string, required: true }
-              - { name: description, label: Mô tả cho Google, type: text }
-              - { name: aboutHeading, label: Tiêu đề phần giới thiệu, type: string, required: true }
-              - { name: about, label: Nội dung giới thiệu, type: text, required: true }
-              - { name: clientsHeading, label: Tiêu đề khách hàng, type: string, required: true }
-              - { name: clientsIntro, label: Đoạn khách hàng, type: text, required: true }
-              - { name: clientsImage, component: image, label: Ảnh khách hàng, required: true }
-              - { name: awardsHeading, label: Tiêu đề giải thưởng, type: string, required: true }
-              - { name: awardsImage, component: image, label: Ảnh giải thưởng, required: true }
-              - { name: teamHeading, label: Tiêu đề đội ngũ, type: string, required: true }
-              - name: team
-                label: Đội ngũ quản lý
-                type: object
-                list: true
-                fields:
-                  - { name: name, label: Họ tên, type: string, required: true }
-                  - { name: role, label: Chức danh, type: string, required: true }
-                  - { name: image, component: image, label: Ảnh, required: true }
-          - <<: *studioText
-            name: en
-            label: English
+          - { name: vi, label: Tiếng Việt, component: studioText }
+          - { name: en, label: English, component: studioText }
       - name: service
         label: Dịch vụ
         type: file
         path: content/pages/service.yml
         format: yaml
         fields:
-          - &serviceText
-            name: vi
-            label: Tiếng Việt
-            type: object
-            fields:
-              - { name: title, label: Tiêu đề trang, type: string, required: true }
-              - { name: description, label: Mô tả cho Google, type: text }
-              - { name: intro, label: Đoạn giới thiệu, type: text, required: true }
-              - name: groups
-                label: Nhóm dịch vụ (Tiền kỳ, Sản xuất, Hậu kỳ)
-                type: object
-                list: true
-                fields:
-                  - { name: heading, label: Tên nhóm, type: string, required: true }
-                  - name: items
-                    label: Dịch vụ
-                    type: object
-                    list: true
-                    fields:
-                      - { name: label, label: Tên, type: string, required: true }
-                      - { name: image, component: image, label: Biểu tượng, required: true }
-              - name: values
-                label: Giá trị cốt lõi
-                type: object
-                list: true
-                fields:
-                  - { name: heading, label: Tiêu đề, type: string, required: true }
-                  - { name: body, label: Nội dung, type: text, required: true }
-                  - { name: image, component: image, label: Ảnh, required: true }
-          - <<: *serviceText
-            name: en
-            label: English
+          - { name: vi, label: Tiếng Việt, component: serviceText }
+          - { name: en, label: English, component: serviceText }
       - name: testimonials
         label: Testimonials
         type: file
         path: content/pages/testimonials.yml
         format: yaml
         fields:
-          - &testimonialsText
-            name: vi
-            label: Tiếng Việt
-            type: object
-            fields:
-              - { name: title, label: Tiêu đề trang, type: string, required: true }
-              - { name: description, label: Mô tả cho Google, type: text }
-              - { name: eyebrow, label: Dòng nhỏ phía trên, type: string, required: true }
-              - { name: heading, label: Tiêu đề lớn, type: string, required: true }
-              - { name: contact, label: Chữ nút liên hệ, type: string, required: true }
-              - { name: more, label: Chữ nút "Xem thêm", type: string, required: true }
-              - name: items
-                label: Nhận xét
-                type: object
-                list: true
-                fields:
-                  - { name: name, label: Tên, type: string, required: true }
-                  - { name: role, label: Chức danh, type: string, required: true }
-                  - { name: quote, label: Nội dung, type: text, required: true }
-                  - { name: image, component: image, label: Ảnh, required: true }
-                  - { name: projectLabel, label: Chữ liên kết dự án, type: string }
-                  - { name: projectHref, label: Liên kết dự án (ví dụ /all-project/ten-du-an/), type: string }
-          - <<: *testimonialsText
-            name: en
-            label: English
+          - { name: vi, label: Tiếng Việt, component: testimonialsText }
+          - { name: en, label: English, component: testimonialsText }
       - name: careers
         label: Tuyển dụng
         type: file
         path: content/pages/careers.yml
         format: yaml
         fields:
-          - &careersText
-            name: vi
-            label: Tiếng Việt
-            type: object
-            fields:
-              - { name: title, label: Tiêu đề trang, type: string, required: true }
-              - { name: description, label: Mô tả cho Google, type: text }
-              - { name: heading, label: Tiêu đề lớn, type: string, required: true }
-              - { name: intro, label: Đoạn giới thiệu, type: text, required: true }
-              - { name: more, label: Chữ nút "Xem thêm", type: string, required: true }
-              - name: contact
-                label: Nút gửi hồ sơ
-                type: object
-                fields:
-                  - { name: label, label: Chữ trên nút, type: string, required: true }
-                  - { name: href, label: Liên kết, type: string, required: true }
-          - <<: *careersText
-            name: en
-            label: English
+          - { name: vi, label: Tiếng Việt, component: careersText }
+          - { name: en, label: English, component: careersText }
       - name: contact
         label: Liên hệ
         type: file
@@ -382,22 +400,8 @@ content:
         fields:
           - { name: hero, component: image, label: Ảnh minh hoạ, required: true }
           - { name: mascot, component: image, label: Linh vật, required: true }
-          - &contactText
-            name: vi
-            label: Tiếng Việt
-            type: object
-            fields:
-              - { name: title, label: Tiêu đề trang, type: string, required: true }
-              - { name: description, label: Mô tả cho Google, type: text }
-              - { name: heading, label: Tiêu đề lớn, type: string, required: true }
-              - { name: highlight, label: Từ nhấn màu, type: string, required: true }
-              - { name: intro, label: Đoạn giới thiệu, type: text, required: true }
-              - { name: short, label: Nút phim ngắn, type: string, required: true }
-              - { name: long, label: Nút phim dài, type: string, required: true }
-              - { name: consent, label: Dòng đồng ý điều khoản, type: text, required: true }
-          - <<: *contactText
-            name: en
-            label: English
+          - { name: vi, label: Tiếng Việt, component: contactText }
+          - { name: en, label: English, component: contactText }
       - name: privacyVi
         label: Chính sách quyền riêng tư (tiếng Việt)
         type: file
@@ -461,19 +465,8 @@ content:
                   - { name: path, label: Đường dẫn, type: string, required: true }
                   - { name: vi, label: Chữ tiếng Việt, type: string, required: true }
                   - { name: en, label: Chữ tiếng Anh, type: string, required: true }
-          - &siteText
-            name: vi
-            label: Footer tiếng Việt
-            type: object
-            fields:
-              - { name: copyright, label: Bản quyền, type: string, required: true }
-              - { name: offices, label: Văn phòng, type: string, list: true, required: true }
-              - { name: privacy, label: Chữ liên kết chính sách, type: string, required: true }
-              - { name: tagline, label: Khẩu hiệu, type: string }
-              - { name: skip, label: Chữ "Chuyển đến nội dung chính", type: string, required: true }
-          - <<: *siteText
-            name: en
-            label: Footer English
+          - { name: vi, label: Footer tiếng Việt, component: siteText }
+          - { name: en, label: Footer English, component: siteText }
       - name: partners
         label: Logo đối tác
         type: file
@@ -513,36 +506,11 @@ content:
             label: Biểu mẫu phim ngắn
             type: object
             fields:
-              - &formText
-                name: vi
-                label: Tiếng Việt
-                type: object
-                fields:
-                  - { name: title, label: Tiêu đề, type: string, required: true }
-                  - { name: description, label: Mô tả, type: text }
-                  - { name: heading, label: Tiêu đề lớn, type: string, required: true }
-                  - { name: submit, label: Chữ nút gửi, type: string, required: true }
-                  - name: fields
-                    label: Các ô nhập
-                    type: object
-                    list: true
-                    fields:
-                      - { name: key, label: Mã ô (không đổi), type: string, required: true }
-                      - { name: label, label: Nhãn, type: string, required: true }
-                      - name: type
-                        label: Kiểu
-                        type: select
-                        options: { values: [text, email, tel, url, select, textarea] }
-                      - { name: required, label: Bắt buộc, type: boolean }
-                      - { name: options, label: Các lựa chọn (cho kiểu select), type: string, list: true }
-              - <<: *formText
-                name: en
-                label: English
+              - { name: vi, label: Tiếng Việt, component: formText }
+              - { name: en, label: English, component: formText }
           - name: long
             label: Biểu mẫu phim dài / điện ảnh
             type: object
             fields:
-              - <<: *formText
-              - <<: *formText
-                name: en
-                label: English
+              - { name: vi, label: Tiếng Việt, component: formText }
+              - { name: en, label: English, component: formText }

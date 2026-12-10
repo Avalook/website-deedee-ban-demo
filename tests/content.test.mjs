@@ -89,3 +89,15 @@ test('.pages.yml gives editors the posts, projects, page texts and settings', ()
   assert.equal(posts.fields.find((field) => field.name === 'cover').component, 'image');
   assert.equal(config.components.image.fields.find((field) => field.name === 'alt').required, true);
 });
+
+test('.pages.yml uses no YAML anchors or merge keys (Pages CMS marks the whole file Invalid)', () => {
+  const text = readFileSync(join(app, '.pages.yml'), 'utf8');
+  assert.doesNotMatch(text, /^\s*-?\s*<<:/m, 'use a Pages CMS component instead of "<<: *anchor"');
+  assert.doesNotMatch(text, /(^|\s)[&*][A-Za-z_][\w-]*\s*$/m, 'use a Pages CMS component instead of a YAML anchor');
+  const config = parseYaml(text);
+  const walk = (fields = []) => fields.forEach((field) => {
+    if (field.component) assert.ok(config.components[field.component], `unknown component "${field.component}"`);
+    walk(field.fields);
+  });
+  config.content.forEach((item) => { walk(item.fields); (item.items || []).forEach((sub) => walk(sub.fields)); });
+});

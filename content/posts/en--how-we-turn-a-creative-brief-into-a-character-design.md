@@ -1,6 +1,6 @@
 ---
 title: How We Turn a Creative Brief into a Character Design
-lang: vi
+lang: en
 slug: how-we-turn-a-creative-brief-into-a-character-design
 status: published
 translation: ''
