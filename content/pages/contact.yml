@@ -1,0 +1,39 @@
+hero:
+  src: /media/site/6166a7430df42aac327ce4.webp
+  alt: Linh vật DeeDee vẽ trên máy tính bảng
+mascot:
+  src: /media/site/300d1135ef421d73ba8750.webp
+  alt: Linh vật DeeDee
+vi:
+  title: Liên hệ
+  description: 'Là một thành viên của Sáng Ý Group, DeeDee Animation Studio là chuyên gia hàng đầu trong
+    tất cả các giai đoạn sản xuất hoạt hình 2D, từ phát triển ý tưởng đến hậu kỳ, trên nhiều định dạng
+    như series, '
+  heading: LIÊN HỆ
+  highlight: CHÚNG TÔI
+  intro: Là một thành viên của Sáng Ý Group, DeeDee Animation Studio là chuyên gia hàng đầu trong tất
+    cả các giai đoạn sản xuất hoạt hình 2D, từ phát triển ý tưởng đến hậu kỳ, trên nhiều định dạng như
+    series, phim ngắn và quảng cáo. Với sự sáng tạo và chuyên nghiệp, chúng tôi hợp tác với các khách
+    hàng hàng đầu trong ngành hoạt hình như Duncan Studio, Shin-ei Animation, 6 Point Harness,... và đã
+    giành được nhiều giải thưởng danh giá, bao gồm Phim 2D Xuất Sắc Nhất tại Liên hoan phim hoạt hình
+    KHEM (2019), Giải Cánh Diều Vàng (2020), Giải Nhất cuộc thi Vietnam Animation IP (2025).
+  short: PHIM NGẮN
+  long: PHIM DÀI / ĐIỆN ẢNH
+  consent: '*** Bằng cách nhấp vào "Gửi đến DeeDee team", bạn đồng ý với Thỏa thuận người dùng, Chính
+    sách quyền riêng tư và Chính sách cookie của chúng tôi.'
+en:
+  title: Contact us
+  description: DeeDee Animation Studio, part of Sáng Ý Group, excels in all stages of 2D animation production,
+    from concept to post-production, across various formats like series, short films, and commercials.
+    Renow
+  heading: CONTACT
+  highlight: US
+  intro: DeeDee Animation Studio, part of Sáng Ý Group, excels in all stages of 2D animation production,
+    from concept to post-production, across various formats like series, short films, and commercials.
+    Renowned for the creativity and professionalism, we collaborate with leading animation clients like
+    Duncan Studio, Shin-ei Animation, 6 Point Harness, etc. and have won prestigious awards, including
+    the Best 2D Film at the KHEM Animation Film Festival (2019), the Golden Kite Award (2020), and the
+    Winner of Vietnam Animation IP Contest (2025).
+  short: SHORT-FORM
+  long: LONG-FORM / FEATURE
+  consent: '*** By clicking "Send", you agree to our User Agreement, Privacy Policy, and Cookie Policy.'

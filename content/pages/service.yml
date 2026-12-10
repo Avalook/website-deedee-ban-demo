@@ -1,0 +1,166 @@
+vi:
+  title: Dịch vụ
+  description: DeeDee Animation Studio cung cấp dịch vụ sản xuất hoạt hình chất lượng cao với tất cả các
+    khâu từ lên ý tưởng, concept, vẽ storyboard, diễn hoạt và cả hậu kỳ.
+  intro: DeeDee Animation Studio cung cấp dịch vụ sản xuất hoạt hình chất lượng cao với tất cả các khâu
+    từ lên ý tưởng, concept, vẽ storyboard, diễn hoạt và cả hậu kỳ.
+  groups:
+  - heading: Tiền Kỳ
+    items:
+    - label: Script Writing
+      image:
+        src: /media/site/fd47f6c3e84536b496e0ae.webp
+        alt: Script Writing
+    - label: Storyboard
+      image:
+        src: /media/site/8f67744c16e9c5734ad8b1.webp
+        alt: Storyboard
+    - label: Dialogue Recording
+      image:
+        src: /media/site/346f26deab1bb90937a6ff.webp
+        alt: Dialogue Recording
+    - label: Character Design
+      image:
+        src: /media/site/97afc878228d55c5c9a6e8.webp
+        alt: Character Design
+    - label: Visual Development
+      image:
+        src: /media/site/0e151bac8ab64f621900e9.webp
+        alt: Visual Development
+  - heading: Sản Xuất
+    items:
+    - label: Hand-Drawn Animation
+      image:
+        src: /media/site/f185abaa10b6fee84eae3b.webp
+        alt: Hand-Drawn Animation
+    - label: Cut-Out Animation
+      image:
+        src: /media/site/52c2b5fb57643df3778b2b.webp
+        alt: Cut-Out Animation
+    - label: Hybrid Animation
+      image:
+        src: /media/site/df6b23b0eb2f493ee5e3f9.webp
+        alt: Hybrid Animation
+  - heading: Hậu Kỳ
+    items:
+    - label: Compositing
+      image:
+        src: /media/site/e59160092a0f86faded1ec.webp
+        alt: Compositing
+    - label: Sound Design
+      image:
+        src: /media/site/ad0babb816d5183675b4a1.webp
+        alt: Sound Design
+    - label: Editing
+      image:
+        src: /media/site/be8df158304c9e209352f1.webp
+        alt: Editing
+  values:
+  - heading: Sáng Tạo
+    body: Tại DeeDee Studio, chúng tôi kiên định với cam kết lấy sự sáng tạo làm một trong các nền tảng
+      cho phong cách làm việc của mình, cũng là yếu tố khiến khách hàng ngạc nhiên và đánh giá cao khi
+      làm việc với chúng tôi. Chúng tôi không ngừng phấn đấu vượt ra khỏi vùng an toàn và thử nghiệm các
+      kỹ thuật mới, thúc đẩy sự sáng tạo của bản thân lên mức cao nhất. Nhờ đó các sản phẩm của DeeDee
+      Studio luôn khiến khách hàng vô cùng hài lòng.
+    image:
+      src: /media/site/e2543dc625ef0c0787e188.webp
+      alt: Sáng Tạo
+  - heading: Quy Trình Sản Xuất Chuẩn Quốc Tế
+    body: Tại DeeDee Studio, chúng tôi tuân thủ quy trình làm việc chuyên nghiệp nghiêm ngặt và hiệu quả
+      cao. Quy trình này đã được áp dụng bởi các Studio uy tín trên thế giới và được chứng minh là hiệu
+      quả và tối ưu (chi tiết các bạn có thể xem bên dưới). Đội ngũ lãnh đạo của chúng tôi, với kiến thức
+      chuyên môn cao và sự nhiệt tình, luôn giám sát tỉ mỉ mỗi một khung hình, đảm bảo chất lượng đầu
+      ra cao nhất.
+    image:
+      src: /media/site/c0a667afc43815a4d80dfe.webp
+      alt: Quy Trình Sản Xuất Chuẩn Quốc Tế
+  - heading: Khả Năng Quản Lý Chuyên Nghiệp
+    body: Chúng tôi tuân thủ quy trình kiểm soát chất lượng nội bộ nghiêm ngặt trong tất cả các khâu.
+      Với tư duy coi chính đánh giá từ khách hàng cũng là một phần của quy trình sản xuất, khách hàng
+      của chúng tôi cũng sẽ tham gia vào khâu đánh giá chất lượng theo từng giai đoạn cụ thể, thông qua
+      các nền tảng đánh giá thời gian thực như Syncsketch, Ftrack.
+    image:
+      src: /media/site/445ac8a009d622d70027fd.webp
+      alt: Khả Năng Quản Lý Chuyên Nghiệp
+en:
+  title: Services
+  description: DeeDee Animation studio offers high-quality animation production services from concept
+    and storyboard to animation and postproduction.
+  intro: DeeDee Animation studio offers high-quality animation production services from concept and storyboard
+    to animation and postproduction.
+  groups:
+  - heading: Pre-Production
+    items:
+    - label: Script Writing
+      image:
+        src: /media/site/fd47f6c3e84536b496e0ae.webp
+        alt: Script Writing
+    - label: Storyboard
+      image:
+        src: /media/site/8f67744c16e9c5734ad8b1.webp
+        alt: Storyboard
+    - label: Dialogue Recording
+      image:
+        src: /media/site/346f26deab1bb90937a6ff.webp
+        alt: Dialogue Recording
+    - label: Character Design
+      image:
+        src: /media/site/97afc878228d55c5c9a6e8.webp
+        alt: Character Design
+    - label: Visual Development
+      image:
+        src: /media/site/0e151bac8ab64f621900e9.webp
+        alt: Visual Development
+  - heading: Production
+    items:
+    - label: Hand-Drawn Animation
+      image:
+        src: /media/site/f185abaa10b6fee84eae3b.webp
+        alt: Hand-Drawn Animation
+    - label: Cut-Out Animation
+      image:
+        src: /media/site/52c2b5fb57643df3778b2b.webp
+        alt: Cut-Out Animation
+    - label: Hybrid Animation
+      image:
+        src: /media/site/df6b23b0eb2f493ee5e3f9.webp
+        alt: Hybrid Animation
+  - heading: Post-Production
+    items:
+    - label: Compositing
+      image:
+        src: /media/site/e59160092a0f86faded1ec.webp
+        alt: Compositing
+    - label: Sound Design
+      image:
+        src: /media/site/ad0babb816d5183675b4a1.webp
+        alt: Sound Design
+    - label: Editing
+      image:
+        src: /media/site/be8df158304c9e209352f1.webp
+        alt: Editing
+  values:
+  - heading: Truly Creative Services
+    body: DeeDee Animation Studio is recognized by its partners as a truly artistic and creative studio.
+      Our team of passionate and experienced storytellers, artists, and animators bring your stories to
+      life like no others. We love drawing and taking part into the creative process to help our partners
+      get the best of their animated projects.
+    image:
+      src: /media/site/e2543dc625ef0c0787e188.webp
+      alt: Truly Creative Services
+  - heading: International Standard Pipeline
+    body: DeeDee’s management team communicates fluently in English and French ensuring straightforward
+      and effective communication with our international partners. Our production pipeline aligns with
+      international standards of quality and security, using up to date and compliant animation technology
+      including Toon Boom Storyboard Pro, Toon Boom Harmony, Adobe After Effects and Clip Studio Paint.
+    image:
+      src: /media/site/c0a667afc43815a4d80dfe.webp
+      alt: International Standard Pipeline
+  - heading: Excellent Project Management
+    body: DeeDee’s excellent project management ensures that we are always meeting our partners’ most
+      demanding requirements. We follow a strict internal quality insurance procedure at all stages of
+      production. Our clients are also invited to review production assets in real time through collaborative
+      platforms such as Syncsketch and Ftrack and be part of the process.
+    image:
+      src: /media/site/445ac8a009d622d70027fd.webp
+      alt: Excellent Project Management

@@ -1,0 +1,20 @@
+vi:
+  title: Tuyển dụng
+  description: Cơ hội làm việc tại DeeDee Animation Studio.
+  heading: Tuyển dụng
+  intro: DeeDee luôn chào đón những nghệ sĩ hoạt hình, họa sĩ và producer yêu nghề. Hãy gửi CV và portfolio
+    cho chúng tôi, và đọc thêm về cách DeeDee làm việc ở các bài viết dưới đây.
+  more: Xem thêm
+  contact:
+    label: Gửi hồ sơ cho DeeDee
+    href: /contact-us/
+en:
+  title: Career
+  description: Career opportunities at DeeDee Animation Studio.
+  heading: Career
+  intro: DeeDee always welcomes passionate animators, artists and producers. Send us your CV and portfolio,
+    and read more about how we work in the articles below.
+  more: See more
+  contact:
+    label: Send your application
+    href: /en/contact-us/

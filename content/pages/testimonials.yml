@@ -1,0 +1,243 @@
+vi:
+  title: Testimonials
+  description: Khách hàng nói gì về DeeDee Animation Studio.
+  eyebrow: NIỀM TIN TỪ NHỮNG TÊN TUỔI LỚN
+  heading: TRONG NGÀNH HOẠT HÌNH
+  contact: Liên hệ DeeDee!
+  more: Xem thêm
+  items:
+  - name: Stéphane Perez
+    role: Trưởng bộ phận sáng tạo tại Dotemu
+    quote: Làm việc với đội ngũ DeeDee là một trải nghiệm thực sự đáng nhớ từ đầu đến cuối. Sự tận tâm,
+      tinh thần cam kết và khát khao liên tục hoàn thiện từng chi tiết của họ thực sự ấn tượng. Bạn có
+      thể cảm nhận ngay rằng sáng tạo chính là một phần cốt lõi trong DNA của DeeDee, khiến quá trình
+      hợp tác vừa truyền cảm hứng vừa đạt hiệu quả rất cao. Đây là một cách làm việc đầy kích thích và
+      chúng tôi rất mong có thêm nhiều cơ hội được trải nghiệm điều đó trong tương lai.
+    image:
+      src: /media/site/8165477e6c2428d64f4eca.webp
+      alt: Dự án của Stéphane Perez
+    projectLabel: Xem dự án
+    projectHref: ''
+  - name: Natalia Poteryakhin
+    role: 'Đạo diễn | Series: Sunny Side Down'
+    quote: Khi làm việc với DeeDee, tôi cảm nhận được rằng mức độ cam kết của họ đối với tầm nhìn sáng
+      tạo và chất lượng sản phẩm không hề thua kém đội ngũ nội bộ của chúng tôi. Khi sự phối hợp ngày
+      càng ăn ý, họ không chỉ bám sát storyboard mà còn chủ động đóng góp thêm những mảng miếng sáng tạo
+      mới và nâng cao diễn xuất hoạt hình để hỗ trợ câu chuyện tốt hơn. Việc giao tiếp luôn nhanh chóng,
+      rõ ràng, và tinh thần làm chủ quy trình của họ đã giúp chúng tôi xây dựng một mối quan hệ hợp tác
+      thành công cũng như linh hoạt điều chỉnh khi cần thiết. Chúng tôi chắc chắn sẽ tiếp tục hợp tác
+      với họ trong tương lai.
+    image:
+      src: /media/site/7833b2e608d873396e0402.webp
+      alt: Dự án của Natalia Poteryakhin
+    projectLabel: Xem dự án
+    projectHref: ''
+  - name: Ron Myrick
+    role: 'Đạo diễn | Netflix series: How to become a mob boss & How to become a cult leader'
+    quote: Tôi muốn bày tỏ sự hài lòng và niềm vui mà mình đã nhận được trong suốt nhiều năm hợp tác với
+      DeeDee Animation Studio. Tất cả những yếu tố quan trọng để tạo nên một sản phẩm hoạt hình đẳng cấp
+      đều được họ đáp ứng xuất sắc. Từ những trải nghiệm thực tế khi làm việc cùng DeeDee, tôi hoàn toàn
+      có thể tự tin giới thiệu họ cho bất kỳ dự án sản xuất hoạt hình nào.
+    image:
+      src: /media/site/b5129e27ba14437b96a84f.webp
+      alt: Dự án của Ron Myrick
+    projectLabel: Xem dự án
+    projectHref: ''
+  - name: Vera Hourani
+    role: Nhà sản xuất của 6 Point Harness
+    quote: Chúng tôi rất thích được làm việc với DeeDee trong suốt nhiều năm qua. Họ luôn mang đến chất
+      lượng ở đẳng cấp hàng đầu và đặt ra tiêu chuẩn rất cao cho chính mình, khiến quá trình hợp tác trở
+      nên dễ dàng và hiệu quả với tất cả những người tham gia dự án.
+    image:
+      src: /media/site/d98a1c17a7f1b5cf1c7c06.webp
+      alt: Dự án của Vera Hourani
+    projectLabel: Xem dự án
+    projectHref: ''
+  - name: Nick Madonna
+    role: Nhà sáng lập PHL Collective
+    quote: 'Tôi đã có cơ hội hợp tác với DeeDee Animation Studio trong dự án Justice League: Cosmic Chaos
+      và không thể hài lòng hơn với kết quả đạt được. Ngay từ giai đoạn đầu sản xuất, sự chuyên nghiệp
+      và sáng tạo của họ đã thực sự nổi bật. Đội ngũ DeeDee dành thời gian để thấu hiểu tầm nhìn của trò
+      chơi và đưa câu chuyện lên màn hình theo cách vượt xa kỳ vọng của tôi. Chất lượng hoạt hình rất
+      ấn tượng, và sự chăm chút đến từng chi tiết đã tạo nên khác biệt rõ rệt. Xuyên suốt quá trình sản
+      xuất, việc trao đổi thông tin luôn diễn ra mượt mà; DeeDee cũng luôn cởi mở tiếp nhận phản hồi để
+      đảm bảo sản phẩm cuối cùng đạt mức hoàn hảo nhất. Tôi hoàn toàn khuyến nghị DeeDee Animation Studio
+      cho bất kỳ ai đang tìm kiếm dịch vụ hoạt hình chất lượng cao, và tôi rất mong được tiếp tục hợp
+      tác với họ trong tương lai.'
+    image:
+      src: /media/site/7ceea94236dcdf1881b126.webp
+      alt: Dự án của Nick Madonna
+    projectLabel: Xem dự án
+    projectHref: ''
+  - name: Aleksandra Krechman
+    role: 'Đạo diễn | Dự án: Cyberslav'
+    quote: Tôi đã có cơ hội làm việc với đội ngũ DeeDee Animation và đó là một trải nghiệm tuyệt vời,
+      vô cùng trơn tru. Dù đây là dự án đầu tiên chúng tôi hợp tác, cả hai bên nhanh chóng tìm được nhịp
+      làm việc chung và phối hợp như thể đang là một đội ngũ trong cùng một văn phòng. Mỗi khi xuất hiện
+      thử thách, đội ngũ sản xuất của DeeDee luôn chủ động cùng nhau phân tích và tìm ra giải pháp hiệu
+      quả. Việc giao tiếp luôn rõ ràng, giúp chúng tôi biết chính xác dự án đang đi đến đâu và điều gì
+      sẽ diễn ra tiếp theo. Không chỉ vậy, các animator của DeeDee còn nhiều lần vượt ngoài mong đợi khi
+      thực hiện những cảnh quay sáng tạo và phức tạp nhất của dự án. Có thể thấy DeeDee thực sự tâm huyết
+      với nghề và luôn nỗ lực mang lại kết quả tốt nhất trong khung thời gian cho phép. Tôi rất sẵn lòng
+      tiếp tục hợp tác với họ và hoàn toàn khuyến nghị DeeDee cho bất kỳ ai đang tìm kiếm một studio hoạt
+      hình tận tâm, tài năng và giao tiếp hiệu quả.
+    image:
+      src: /media/site/8460632530f6cfcbce8ab3.webp
+      alt: Dự án của Aleksandra Krechman
+    projectLabel: Xem dự án
+    projectHref: ''
+  - name: Nick Struutinsky
+    role: 'Nhà sản xuất | Dự án: Cyberslav'
+    quote: Được hợp tác cùng DeeDee Animation Studio thực sự là một niềm vui. Họ cực kỳ linh hoạt, có
+      thể thích nghi với cả những thử thách khó khăn nhất - và dự án của chúng tôi chắc chắn là một hành
+      trình như vậy. Sau gần hai năm cộng tác, tôi nhận thấy DeeDee là một đối tác đáng tin cậy, đủ năng
+      lực xử lý khối lượng sản xuất lớn mà vẫn mang lại kết quả xuất sắc. Quan trọng không kém, họ phối
+      hợp rất ăn ý với các đội ngũ khác để đảm bảo sự đồng nhất trong những dự án quy mô lớn.
+    image:
+      src: /media/site/ef1247839be62626d57d50.webp
+      alt: Dự án của Nick Struutinsky
+    projectLabel: Xem dự án
+    projectHref: ''
+  - name: Adam Belfer
+    role: Nhà sáng lập của Cartuna
+    quote: Hợp tác với DeeDee Animation Studio là một trải nghiệm nổi bật từ đầu đến cuối dự án. Tay nghề
+      của họ thuộc hàng xuất sắc, giao tiếp luôn rõ ràng và chủ động, đồng thời họ thể hiện sự đáng tin
+      cậy tuyệt đối trong suốt quá trình làm việc. Khi chúng tôi đưa ra các góp ý, kể cả những yêu cầu
+      rất chi tiết, DeeDee luôn linh hoạt phối hợp để đáp ứng tốt nhất. Họ thực sự là một phần mở rộng
+      đáng tin cậy của đội ngũ sản xuất của chúng tôi, và kết quả cuối cùng đã vượt ngoài mong đợi.
+    image:
+      src: /media/site/00a93b24751daeebd620cc.webp
+      alt: Dự án của Adam Belfer
+    projectLabel: Xem dự án
+    projectHref: ''
+  - name: Sarah Denham
+    role: Nhà sản xuất | Dự án Olive Treehouse
+    quote: Làm việc với DeeDee thực sự là một trải nghiệm vô cùng suôn sẻ. Họ giao tiếp rõ ràng, đúng
+      lúc và chuyên nghiệp - chính xác với những gì bạn mong đợi ở một đối tác sáng tạo. Với vai trò là
+      một nhà sản xuất phải quản lý vô số đầu việc, tôi cảm thấy rất yên tâm khi biết rằng mình có thể
+      tin tưởng đội ngũ của DeeDee luôn bàn giao sản phẩm chất lượng cao, đúng tiến độ trong mọi dự án.
+      Tốc độ xử lý nhanh chóng cùng khả năng thực hiện các chỉnh sửa một cách hoàn hảo của họ liên tục
+      vượt ngoài kỳ vọng của tôi. Tôi không thể mong đợi một đối tác hoạt hình nào tốt hơn thế.
+    image:
+      src: /media/site/284754a18aacb4efef2866.webp
+      alt: Dự án của Sarah Denham
+    projectLabel: Xem dự án
+    projectHref: ''
+en:
+  title: Testimonials
+  description: What our clients say about DeeDee Animation Studio.
+  eyebrow: TRUSTED BY BIG NAMES
+  heading: IN THE ANIMATION INDUSTRY
+  contact: Contact DeeDee!
+  more: Show more
+  items:
+  - name: Stéphane Perez
+    role: Head of Creative Agency at Dotemu
+    quote: Working with the DeeDee team has been a real pleasure from start to finish. Their attentiveness,
+      commitment, and constant drive to push every detail to its fullest are truly remarkable. You can
+      immediately feel that creativity is at the core of their DNA, making the collaboration inspiring
+      and highly effective. A truly stimulating way of working that we’d love to experience more often.
+    image:
+      src: /media/site/8165477e6c2428d64f4eca.webp
+      alt: Project by Stéphane Perez
+    projectLabel: See project
+    projectHref: ''
+  - name: Natalia Poteryakhin
+    role: 'Director | Series: Sunny Side Down'
+    quote: Working with Deedee, I felt the commitment to the vision and quality was as high as the internal
+      team. As we grew our rapport, they were able to go beyond the boards and creatively contribute new
+      gags and advance the animation performance to support the story! Communication was prompt and ownership
+      of the process helped us ensure a successful partnership and pivot as needed. We would collaborate
+      with them again.
+    image:
+      src: /media/site/7833b2e608d873396e0402.webp
+      alt: Project by Natalia Poteryakhin
+    projectLabel: See project
+    projectHref: ''
+  - name: Ron Myrick
+    role: 'Đạo diễn | Netflix series: How to become a mob boss & How to become a cult leader'
+    quote: I would like to proclaim the satisfaction and pleasure I have received over the years working
+      with DeeDee animation studio. All of the important boxes for delivering first class animation are
+      checked off. As a result of my personal experiences working with Dee DeeI can highly recommend them
+      for animation production.
+    image:
+      src: /media/site/b5129e27ba14437b96a84f.webp
+      alt: Project by Ron Myrick
+    projectLabel: See project
+    projectHref: ''
+  - name: Vera Hourani
+    role: Producer at 6 Point Harness
+    quote: We've loved working with DeeDee over the years. They do top-notch work and hold themselves
+      to a high bar of quality that makes working with them easy for everyone involved.
+    image:
+      src: /media/site/d98a1c17a7f1b5cf1c7c06.webp
+      alt: Project by Vera Hourani
+    projectLabel: See project
+    projectHref: ''
+  - name: Nick Madonna
+    role: Founder at PHL Collective
+    quote: 'I had the pleasure of working with DeeDee Animation Studio on Justice League: Cosmic Chaos,
+      and I couldn''t be happier with the outcome. From the start of production, their professionalism
+      and creativity stood out. The team at DeeDee took the time to understand the game''s vision and
+      brought the story to life in a way that exceeded my expectations. The quality of the animation was
+      exceptional, and their attention to detail truly made a difference. Communication throughout the
+      entire production was seamless, and DeeDee was always open to feedback, ensuring that the final
+      product was perfect.I highly recommend DeeDee Animation Studio to anyone looking for top-notch animation
+      services, and I look forward to collaborating with them again in the future!'
+    image:
+      src: /media/site/7ceea94236dcdf1881b126.webp
+      alt: Project by Nick Madonna
+    projectLabel: See project
+    projectHref: ''
+  - name: Aleksandra Krechman
+    role: 'Director | Project: Cyberslav'
+    quote: I had the pleasure of working with the DeeDee Animation team, and it was a great and smooth
+      experience. Although it was our first project together, we found our rhythm and as a result worked
+      as if we were one team in the same office - seamlessly. Whenever challenges arose, the DeeDee production
+      crew was proactive in brainstorming and finding effective solutions. Communication was always clear,
+      so we knew exactly where we were headed and what to expect. On top of that, the animators often
+      exceeded expectations, delivering some of the most creative and complex shots in the project. It’s
+      clear that the DeeDee team cares deeply about their craft and about delivering the best possible
+      results in the available time. I would be happy to collaborate with them again and highly recommend
+      them to anyone looking for a dedicated, talented, and communicative animation studio.
+    image:
+      src: /media/site/8460632530f6cfcbce8ab3.webp
+      alt: Project by Aleksandra Krechman
+    projectLabel: See project
+    projectHref: ''
+  - name: Nick Struutinsky
+    role: 'Producer | Project: Cyberslav'
+    quote: It has been a real pleasure working with DeeDee Animation Studio. They are exceptionally versatile,
+      able to adapt to even the most challenging adventures - which ours certainly was. Over nearly two
+      years of collaboration, I have come to know DeeDee as a reliable partner, capable of handling substantial
+      production demands while delivering outstanding results. Just as importantly, they work seamlessly
+      with other teams to ensure consistency across large-scale productions.
+    image:
+      src: /media/site/ef1247839be62626d57d50.webp
+      alt: Project by Nick Struutinsky
+    projectLabel: See project
+    projectHref: ''
+  - name: Adam Belfer
+    role: Founder at Cartuna
+    quote: Working with DeeDee Animation Studio was a standout experience from start to finish. Their
+      craftsmanship was top-tier, communication was clear and proactive, and they proved to be incredibly
+      dependable throughout the process. When we had notes, even very specific ones, they would always
+      be flexible to work with us. They were a trusted extension of our production team, and the final
+      result exceeded expectations.
+    image:
+      src: /media/site/00a93b24751daeebd620cc.webp
+      alt: Project by Adam Belfer
+    projectLabel: See project
+    projectHref: ''
+  - name: Sarah Denham
+    role: 'Producer | Project: Olive Treehouse'
+    quote: Working with Dee Dee Animation has been a truly seamless experience. Their communication is
+      clear, timely, and professional; exactly what you hope for in a creative partner. As a producer
+      managing countless moving parts, it’s a relief to know I can rely on their team to deliver high-quality
+      work, on time, every time. Their quick turnaround and flawless execution of revisions have consistently
+      exceeded my expectations. I couldn’t ask for a better partner in animation.
+    image:
+      src: /media/site/284754a18aacb4efef2866.webp
+      alt: Project by Sarah Denham
+    projectLabel: See project
+    projectHref: ''

@@ -1,0 +1,86 @@
+siteName: DeeDee Animation Studio
+clarityId: ''
+phone: (+84) 903 415 890
+email: contact@deedeestudio.net
+logo:
+  src: /media/site/74676f9cd42d1eb08e2a98.webp
+  alt: DeeDee Animation Studio
+footerLogo:
+  src: /media/site/54956f2e84e06cf06f1013.webp
+  alt: DeeDee Animation Studio - Where Animation Exceeds Expectations
+mascot:
+  src: /media/site/ddf32b8546ec2f53603c95.webp
+  alt: Linh vật DeeDee ôm gối
+defaultOgImage:
+  src: /media/site/4ac4fd134953b122110539.webp
+  alt: DeeDee Animation Studio
+social:
+- name: Facebook
+  url: https://www.facebook.com/deedeeteam
+  icon: /media/site/74eaa6b70b32fa5178725a.webp
+- name: LinkedIn
+  url: https://www.linkedin.com/company/deedee-animation-studio/
+  icon: /media/site/a0e03606a4c45eaabb5789.webp
+- name: YouTube
+  url: https://www.youtube.com/@deedee.studio
+  icon: /media/site/e1840d6a03078d299acd81.webp
+- name: Instagram
+  url: https://www.instagram.com/deedee.animation.studio/
+  icon: /media/site/014fd36a43bf116b12f13f.webp
+- name: X
+  url: https://x.com/deedeeanimation
+  icon: /media/site/63245ed5ccefc3578b46df.webp
+- name: Vimeo
+  url: https://vimeo.com/deedeestudio
+  icon: /media/site/5a3c184285e6718983c4bf.webp
+- name: Behance
+  url: https://www.behance.net/deedee-studio
+  icon: /media/site/30af5642d69f2345633e30.webp
+nav:
+- key: home
+  path: ''
+  vi: Trang chủ
+  en: Home
+- key: our-work
+  path: our-work
+  vi: Dự án
+  en: Our work
+- key: testimonials
+  path: testimonials
+  vi: Testimonials
+  en: Testimonials
+- key: news
+  path: news
+  vi: Tin tức
+  en: News
+- key: contact-us
+  path: contact-us
+  vi: Liên hệ
+  en: Contact us
+- key: careers
+  path: careers
+  vi: Tuyển dụng
+  en: Career
+  children:
+  - path: service
+    vi: Dịch vụ
+    en: Services
+  - path: studio
+    vi: Về chúng tôi
+    en: About us
+vi:
+  copyright: © 2025 DeeDee Animation Studio. All Rights Reserved.
+  offices:
+  - 'Trụ sở chính: Central Point Bld., số 219 Trung Kính, Cầu Giấy, Hà Nội, Việt Nam'
+  - 'Chi nhánh: SGR Bld., số 167-169 Điện Biên Phủ, Quận 1, TP. Hồ Chí Minh'
+  privacy: Chính sách quyền riêng tư
+  tagline: Where Animation Exceeds Expectations
+  skip: Chuyển đến nội dung chính
+en:
+  copyright: © 2025 DeeDee Animation Studio. All Rights Reserved.
+  offices:
+  - 'Head office: Central Point Bld., No. 219 Trung Kinh Str., Cau Giay Dist., Hanoi, Vietnam'
+  - 'Branch office: SGR Bld., No. 167-169 Dien Bien Phu Str., District 1, Ho Chi Minh City, Vietnam'
+  privacy: Privacy Policy
+  tagline: Where Animation Exceeds Expectations
+  skip: Skip to main content

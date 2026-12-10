@@ -1,0 +1,137 @@
+heroImage:
+  src: /media/site/4ac4fd134953b122110539.webp
+  alt: Cảnh phim hoạt hình DeeDee
+heroVideo: /media/videos/hero.mp4
+vi:
+  title: DeeDee Animation Studio - Studio sản xuất hoạt hình 2D
+  description: DeeDee Animation Studio là studio hoạt hình 2D tại Hà Nội, cung cấp dịch vụ từ ý tưởng,
+    storyboard, diễn hoạt đến hậu kỳ cho phim dài tập, phim ngắn, TVC và game.
+  heroTitle: Direction. Production. Animation.
+  heroSubtitle: Liên hệ với DeeDee về dự án của bạn!
+  heroShort: PHIM NGẮN
+  heroLong: PHIM DÀI
+  partnersTitle: ĐỐI TÁC
+  testimonials:
+  - quote: Với vai trò là một nhà sản xuất phải quản lý vô số hạng mục cùng lúc, tôi cảm thấy thật yên
+      tâm khi có thể tin tưởng vào đội ngũ của DeeDee để luôn bàn giao sản phẩm chất lượng cao, đúng tiến
+      độ trong mọi trường hợp. Khả năng xử lý nhanh chóng cùng việc chỉnh sửa hoàn hảo của họ liên tục
+      vượt xa kỳ vọng của tôi. Tôi không thể mong có một đối tác animation nào tuyệt vời hơn thế.
+    name: Sarah Denham
+    role: Nhà sản xuất | Dự án Olive Treehouse
+  - quote: Trong gần hai năm hợp tác, tôi đã có dịp hiểu rõ DeeDee là một đối tác đáng tin cậy, có thể
+      đáp ứng những yêu cầu sản xuất quy mô lớn mà vẫn đảm bảo chất lượng vượt trội. Quan trọng không
+      kém, họ còn phối hợp nhịp nhàng với các đội ngũ khác để đảm bảo sự thống nhất trong toàn bộ quá
+      trình sản xuất quy mô lớn.
+    name: Nick Struutinsky
+    role: Nhà sản xuất | Dự án Cyberslav
+  - quote: Chất lượng hoạt hình cực kỳ xuất sắc, và tôi chân thành khuyến nghị DeeDee Animation Studio
+      cho bất kỳ ai đang tìm kiếm một dịch vụ animation đẳng cấp. Tôi rất mong sẽ có cơ hội hợp tác cùng
+      họ một lần nữa trong tương lai!
+    name: Nick Madonna
+    role: Nhà sáng lập PHL Collective
+  - quote: Làm việc với DeeDee Animation Studio là một trải nghiệm tuyệt vời, từ đầu cho đến cuối dự án.
+      Tay nghề của DeeDee thuộc hàng đỉnh cao!
+    name: Adam Belfer
+    role: Nhà sáng lập series hoạt hình "Genevieve's Playhouse"
+  - quote: Qua nhiều năm làm việc với DeeDee Animation Studio, tôi có thể khẳng định rằng họ luôn đáp
+      ứng đầy đủ những yếu tố quan trọng của một sản phẩm hoạt hình chất lượng hàng đầu!
+    name: Ron Myrick
+    role: Đạo diễn | Netflix series "How to become a mob boss" & "How to become a cult leader"
+  servicesTitle: Lĩnh vực Hoạt động
+  servicesText: Từ ý tưởng và storyboard đến sản xuất hoạt hình và hậu kỳ, DeeDee Animation Studio mang
+    đến những thước phim hoạt hình 2D tràn đầy sức sống, sáng tạo và nghệ thuật. Danh mục sản phẩm của
+    chúng tôi trải dài trên nhiều định dạng và nội dung khác nhau, bao gồm phim hoạt hình, series, phim
+    ngắn, video giáo dục, MV ca nhạc và TVC quảng cáo,...
+  services:
+  - label: Originals
+    href: /our-work/
+    image:
+      src: /media/site/source-ab73e1eaa32d0c4.webp
+      alt: Originals - DeeDee
+  - label: Long-form
+    href: /our-work/?tab=2
+    image:
+      src: /media/site/source-10baebf235b19f9.webp
+      alt: Long-form - DeeDee
+  - label: Short-form
+    href: /our-work/?tab=3
+    image:
+      src: /media/site/source-353829dbd4cac4b.webp
+      alt: Short-form - DeeDee
+  - label: Games
+    href: /our-work/?tab=4
+    image:
+      src: /media/site/source-06c9708ce1f4de2.webp
+      alt: Games - DeeDee
+  awardsTitle: Giải thưởng & Thành tích
+  newsTitle: Tin tức & Hoạt động
+  more: Xem thêm
+  featuredTitle: Dự án tiêu biểu
+  contactTitle: Liên hệ với DeeDee!
+  contactButton: Liên hệ về dự án
+en:
+  title: DeeDee Animation Studio - 2D Animation Studio from Vietnam
+  description: DeeDee Animation Studio is a 2D animation studio in Hanoi offering concept, storyboard,
+    animation and post-production for series, shorts, commercials and games.
+  heroTitle: Direction. Production. Animation.
+  heroSubtitle: Let's partner up and animate!
+  heroShort: SHORT-FORM
+  heroLong: LONG-FORM
+  partnersTitle: PARTNERS
+  testimonials:
+  - quote: As a producer managing countless moving parts, it's a relief to know I can rely on their team
+      to deliver high-quality work, on time, every time. Their quick turnaround and flawless execution
+      of revisions have consistently exceeded my expectations. I couldn't ask for a better partner in
+      animation.
+    name: Sarah Denham
+    role: 'Producer | Project: Olive Treehouse'
+  - quote: Over nearly two years of collaboration, I have come to know DeeDee as a reliable partner, capable
+      of handling substantial production demands while delivering outstanding results. Just as importantly,
+      they work seamlessly with other teams to ensure consistency across large-scale productions.
+    name: Nick Struutinsky
+    role: 'Producer | Project: Cyberslav'
+  - quote: The quality of the animation was exceptional, and I highly recommend DeeDee Animation Studio
+      to anyone looking for top-notch animation services. I look forward to collaborating with them again
+      in the future!
+    name: Nick Madonna
+    role: Founder of PHL Collective
+  - quote: Working with DeeDee Animation Studio was a standout experience from start to finish. Their
+      craftsmanship was top-tier.
+    name: Adam Belfer
+    role: Founder at Cartuna Series "Genevieve's Playhouse"
+  - quote: I would like to proclaim the satisfaction and pleasure I have received over the years working
+      with DeeDee animation studio, all of the important boxes for delivering first class animation are
+      checked off.
+    name: Ron Myrick
+    role: Director | Netflix series "How to become a mob boss" & "How to become a cult leader"
+  servicesTitle: Area of Expertise
+  servicesText: From concept and storyboard to animation and post-production, we intuitively and artistically
+    bring 2D-animated stories to life in a variety of contents and formats, such as Animated Films, Series,
+    Shorts, Educational Videos, Music Videos, and TV Commercials, etc.
+  services:
+  - label: Originals
+    href: /en/our-work/
+    image:
+      src: /media/site/source-ab73e1eaa32d0c4.webp
+      alt: Originals - DeeDee
+  - label: Long-form
+    href: /en/our-work/?tab=2
+    image:
+      src: /media/site/source-10baebf235b19f9.webp
+      alt: Long-form - DeeDee
+  - label: Short-form
+    href: /en/our-work/?tab=3
+    image:
+      src: /media/site/source-353829dbd4cac4b.webp
+      alt: Short-form - DeeDee
+  - label: Games
+    href: /en/our-work/?tab=4
+    image:
+      src: /media/site/source-06c9708ce1f4de2.webp
+      alt: Games - DeeDee
+  awardsTitle: Awards & Achievements
+  newsTitle: News & Activities
+  more: See more
+  featuredTitle: Featured projects
+  contactTitle: Contact DeeDee!
+  contactButton: Contact us about your project

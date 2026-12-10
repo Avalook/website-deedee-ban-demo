@@ -1,0 +1,126 @@
+vi:
+  title: Về chúng tôi
+  description: DeeDee Animation Studio (thuộc BRIDEA., JSC), được thành lập vào năm 2017 tại Hà Nội, Việt
+    Nam bắt nguồn từ niềm đam mê dành cho nghệ thuật animation và kể chuyện. Tại DeeDee, những câu chuyện
+    được kể
+  aboutHeading: VỀ CHÚNG TÔI
+  about: 'DeeDee Animation Studio (thuộc BRIDEA., JSC), được thành lập vào năm 2017 tại Hà Nội, Việt Nam
+    bắt nguồn từ niềm đam mê dành cho nghệ thuật animation và kể chuyện. Tại DeeDee, những câu chuyện
+    được kể qua hoạt hình 2D một cách sáng tạo và thu hút qua tất cả các khâu từ lên ý tưởng, concept,
+    vẽ storyboard, diễn hoạt và cả hậu kỳ,... chúng tôi yêu vẽ! Chúng tôi có kinh nghiệm sản xuất đa dạng
+    các thể loại gồm series hoạt hình, TVC, music video, phim hoạt hình ngắn,…
+
+
+    Ngoài việc thực hiện dự án hoạt hình 2D cho các bên đối tác, sứ mệnh lớn hơn của chúng tôi là đem
+    hoạt hình Việt Nam và nghệ sĩ hoạt hình Việt Nam đến với thế giới bằng việc phát triển những dự án
+    phim độc lập có dấu ấn Đông Nam Á, và có thể chạm tới trái tim của khán giả trên toàn thế giới.'
+  clientsHeading: KHÁCH HÀNG
+  clientsIntro: 'Với dịch vụ sản xuất animation chất lượng quốc tế, DeeDee đã nhận được sự tin tưởng từ
+    các đối tác uy tín, đi đầu các lĩnh vực, cả trong nước và quốc tế, như:'
+  clientsImage:
+    src: /media/site/45ccc68e01aa657d3e383e.webp
+    alt: Logo các khách hàng của DeeDee
+  awardsImage:
+    src: /media/site/29172162b7b1d76aa4105c.webp
+    alt: Các giải thưởng của DeeDee
+  awardsHeading: GIẢI THƯỞNG
+  teamHeading: ĐỘI NGŨ QUẢN LÝ
+  team:
+  - name: Dang Hai Quang
+    role: Founder/CEO
+    image:
+      src: /media/site/123bbade9e749d34addab3.webp
+      alt: Dang Hai Quang
+  - name: Le Quynh Nhu
+    role: Co-Founder/Studio Manager
+    image:
+      src: /media/site/2dbc40fdccb5d235de1091.webp
+      alt: Le Quynh Nhu
+  - name: Doan Anh Kiet
+    role: Co-Founder/Head Of Animation
+    image:
+      src: /media/site/947c1989653a3afaea66bd.webp
+      alt: Doan Anh Kiet
+  - name: Ha Huy Hoang
+    role: Co-Founder/Art Director/ Animation Supervisor
+    image:
+      src: /media/site/a048de6261d10adfa917de.webp
+      alt: Ha Huy Hoang
+  - name: Sylvain Grisollet
+    role: Business Development Director
+    image:
+      src: /media/site/cf534697ee346e598afab7.webp
+      alt: Sylvain Grisollet
+  - name: Trinh Nguy
+    role: Project Manager
+    image:
+      src: /media/site/c9fc36cba53443d731a9a9.webp
+      alt: Trinh Nguy
+  - name: Do Thanh Trung
+    role: Animation Director
+    image:
+      src: /media/site/41281d9fcc69060f4501f0.webp
+      alt: Do Thanh Trung
+en:
+  title: About us
+  description: DeeDee Animation Studio (a BRIDEA., JSC company), was founded in 2017 in Hanoi, Vietnam
+    from a passion for the art of animation and storytelling. At DeeDee we bring 2D-animated stories to
+    life in a cr
+  aboutHeading: ABOUT US
+  about: 'DeeDee Animation Studio (a BRIDEA., JSC company), was founded in 2017 in Hanoi, Vietnam from
+    a passion for the art of animation and storytelling. At DeeDee we bring 2D-animated stories to life
+    in a creative and artistic way from concept and storyboard to animation and post-production…and we
+    love to draw! We are experienced with a wide range of formats including animated Films, Series, Shorts,
+    Educational Videos, Music Videos, and TV Commercials.
+
+
+    Apart from helping others with their 2D-animated projects, we also aim at bringing Vietnam''s animation
+    and animators onto the world’s stage by developing international-appeal IPs with a Southeast-Asian
+    touch.'
+  clientsHeading: CLIENTS
+  clientsIntro: 'DeeDee Animation Studio is trusted by influential, industry-leading partners, both locally
+    and internationally:'
+  clientsImage:
+    src: /media/site/45ccc68e01aa657d3e383e.webp
+    alt: Logos of DeeDee clients
+  awardsImage:
+    src: /media/site/29172162b7b1d76aa4105c.webp
+    alt: Awards won by DeeDee
+  awardsHeading: AWARDS AND ACHIEVEMENT
+  teamHeading: MANAGEMENT TEAM
+  team:
+  - name: Dang Hai Quang
+    role: Founder/CEO
+    image:
+      src: /media/site/123bbade9e749d34addab3.webp
+      alt: Dang Hai Quang
+  - name: Le Quynh Nhu
+    role: Co-Founder/Studio Manager
+    image:
+      src: /media/site/2dbc40fdccb5d235de1091.webp
+      alt: Le Quynh Nhu
+  - name: Doan Anh Kiet
+    role: Co-Founder/Head Of Animation
+    image:
+      src: /media/site/947c1989653a3afaea66bd.webp
+      alt: Doan Anh Kiet
+  - name: Ha Huy Hoang
+    role: Co-Founder/Art Director/ Animation Supervisor
+    image:
+      src: /media/site/a048de6261d10adfa917de.webp
+      alt: Ha Huy Hoang
+  - name: Sylvain Grisollet
+    role: Business Development Director
+    image:
+      src: /media/site/cf534697ee346e598afab7.webp
+      alt: Sylvain Grisollet
+  - name: Trinh Nguy
+    role: Project Manager
+    image:
+      src: /media/site/c9fc36cba53443d731a9a9.webp
+      alt: Trinh Nguy
+  - name: Do Thanh Trung
+    role: Animation Director
+    image:
+      src: /media/site/41281d9fcc69060f4501f0.webp
+      alt: Do Thanh Trung

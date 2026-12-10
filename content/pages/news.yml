@@ -1,0 +1,30 @@
+vi:
+  title: Tin tức
+  description: Tin tức, hoạt động và kiến thức về hoạt hình 2D từ DeeDee Animation Studio.
+  heading: Tin tức
+  tabs:
+  - category: Hoạt động
+    label: Hoạt động
+  - category: Góc chuyên gia
+    label: Góc chuyên gia
+  - category: Kiến thức
+    label: Kiến thức
+  more: Xem thêm
+  read: Xem Nội Dung
+  empty: Chưa có bài viết.
+  all: Tất cả
+en:
+  title: News
+  description: News, activities and animation knowledge from DeeDee Animation Studio.
+  heading: News
+  tabs:
+  - category: Activities
+    label: Activities
+  - category: Expert Talk
+    label: Expert Talk
+  - category: Academy
+    label: Academy
+  more: See more
+  read: Read more
+  empty: No posts yet.
+  all: All

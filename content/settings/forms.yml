@@ -1,0 +1,218 @@
+short:
+  vi:
+    title: Liên hệ về dự án phim ngắn
+    description: ''
+    heading: Liên hệ về dự án phim ngắn
+    submit: Gửi đến DeeDee team
+    fields:
+    - key: ho_ten
+      label: Họ tên
+      type: text
+      required: true
+    - key: email_6a7e
+      label: Email
+      type: email
+      required: true
+    - key: sdt_zalo_whats_app_telegram
+      label: SĐT / Zalo / WhatsApp / Telegram
+      type: tel
+      required: true
+    - key: website_linkedin
+      label: Website / Linkedin
+      type: url
+      required: false
+    - key: loai_du_an_1
+      label: Loại dự án
+      type: select
+      required: true
+      options:
+      - Phim ngắn
+      - TVC / quảng cáo
+      - MV ca nhạc
+      - Video giáo dục
+      - Game
+      - Khác
+    - key: ngan_sach_du_kien
+      label: Ngân sách dự kiến
+      type: text
+      required: true
+    - key: thoi_gian_du_kien_bat_dau_1
+      label: Thời gian dự kiến bắt đầu
+      type: select
+      required: true
+      options:
+      - Càng sớm càng tốt
+      - Trong 1 tháng
+      - 1 - 3 tháng
+      - 3 - 6 tháng
+      - Trên 6 tháng
+    - key: mo_ta_them_ve_du_an
+      label: Mô tả thêm về dự án
+      type: textarea
+      required: false
+  en:
+    title: Short project inquiry
+    description: ''
+    heading: Short project inquiry
+    submit: Send to DeeDee team
+    fields:
+    - key: ho_ten
+      label: Full name
+      type: text
+      required: true
+    - key: email_6a7e
+      label: Email
+      type: email
+      required: true
+    - key: sdt_zalo_whats_app_telegram
+      label: WhatsApp / Telegram / Phone number
+      type: tel
+      required: true
+    - key: website_linkedin
+      label: Website / Linkedin
+      type: url
+      required: false
+    - key: loai_du_an_1
+      label: Project type
+      type: select
+      required: true
+      options:
+      - Short film
+      - TVC / commercial
+      - Music video
+      - Educational video
+      - Game
+      - Other
+    - key: ngan_sach_du_kien
+      label: Tentative budget
+      type: text
+      required: true
+    - key: thoi_gian_du_kien_bat_dau_1
+      label: Estimated start time
+      type: select
+      required: true
+      options:
+      - As soon as possible
+      - Within 1 month
+      - 1 - 3 months
+      - 3 - 6 months
+      - More than 6 months
+    - key: mo_ta_them_ve_du_an
+      label: Message
+      type: textarea
+      required: false
+long:
+  vi:
+    title: Liên hệ về dự án phim dài / điện ảnh
+    description: ''
+    heading: Liên hệ về dự án phim dài / điện ảnh
+    submit: Gửi đến DeeDee team
+    fields:
+    - key: ho_ten
+      label: Họ tên
+      type: text
+      required: true
+    - key: email_6a7e
+      label: Email
+      type: email
+      required: true
+    - key: sdt_zalo_whats_app_telegram
+      label: SĐT / Zalo / WhatsApp / Telegram
+      type: tel
+      required: true
+    - key: website_linkedin
+      label: Website / Linkedin
+      type: url
+      required: false
+    - key: loai_du_an_1
+      label: Loại dự án
+      type: select
+      required: true
+      options:
+      - Series / phim dài tập
+      - Phim điện ảnh
+      - Khác
+    - key: ngan_sach_du_kien
+      label: Ngân sách dự kiến
+      type: text
+      required: true
+    - key: trang_thai_du_an_1
+      label: Trạng thái dự án
+      type: select
+      required: true
+      options:
+      - Ý tưởng
+      - Có kịch bản
+      - Đang phát triển
+      - Sẵn sàng sản xuất
+    - key: thoi_gian_du_kien_bat_dau_1
+      label: Thời gian dự kiến bắt đầu
+      type: select
+      required: true
+      options:
+      - Càng sớm càng tốt
+      - Trong 1 tháng
+      - 1 - 3 tháng
+      - 3 - 6 tháng
+      - Trên 6 tháng
+    - key: mo_ta_them_ve_du_an
+      label: Mô tả thêm về dự án
+      type: textarea
+      required: false
+  en:
+    title: Series & feature film inquiry
+    description: ''
+    heading: Series & feature film inquiry
+    submit: Send to DeeDee team
+    fields:
+    - key: ho_ten
+      label: Full name
+      type: text
+      required: true
+    - key: email_6a7e
+      label: Email
+      type: email
+      required: true
+    - key: sdt_zalo_whats_app_telegram
+      label: WhatsApp / Telegram / Phone number
+      type: tel
+      required: true
+    - key: website_linkedin
+      label: Website / Linkedin
+      type: url
+      required: false
+    - key: loai_du_an_1
+      label: Project type
+      type: select
+      required: true
+      options:
+      - Series
+      - Feature film
+      - Other
+    - key: ngan_sach_du_kien
+      label: Tentative total budget
+      type: text
+      required: true
+    - key: trang_thai_du_an_1
+      label: Project status
+      type: select
+      required: true
+      options:
+      - Idea
+      - Script ready
+      - In development
+      - Ready for production
+    - key: thoi_gian_du_kien_bat_dau_1
+      label: Estimated start time
+      type: select
+      required: true
+      options:
+      - As soon as possible
+      - Within 1 month
+      - 1 - 3 months
+      - 3 - 6 months
+      - More than 6 months
+    - key: mo_ta_them_ve_du_an
+      label: Message
+      type: textarea
+      required: false
