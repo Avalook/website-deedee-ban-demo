@@ -2,7 +2,7 @@
 title: Bài thử tạo mới qua Pages CMS
 lang: vi
 slug: bai-thu-tao-moi-cms
-status: published
+status: hidden
 date: 2026-12-10
 updated: 2026-12-10
 cover:
