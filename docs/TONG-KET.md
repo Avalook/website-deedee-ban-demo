@@ -27,7 +27,7 @@ Website DeeDee Animation Studio được dựng lại bằng Astro 7 (xuất ra 
 | Ảnh dự án | 35 MB |
 | Ảnh trang và biểu tượng | 1,7 MB |
 | Video đầu trang | 7,0 MB (bản gốc 42,4 MB, nén về 1280 px, bỏ âm thanh) |
-| Kho Git | xem mục 7 (giới hạn 1 GB) |
+| Kho Git | 158 MB thư mục `.git` sau khi nén (giới hạn 1 GB) |
 
 ## 3. Kiểm tra
 
