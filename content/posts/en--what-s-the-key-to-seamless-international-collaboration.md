@@ -15,7 +15,7 @@ tags:
 - International Collaboration
 date: '2026-09-25'
 cover:
-  src: /media/migrated/a04cc695b57af1cfb05e13.webp
+  src: /media/posts/a04cc695b57af1cfb05e13.webp
   alt: What’s the Key to Seamless International Collaboration?
 ---
 
@@ -27,7 +27,7 @@ Animation production is becoming increasingly global. A project may be developed
 
 This is where **hybrid production** comes in.
 
-![DeeDee team contributed to OMG…Yes!, an Adult Swim Original](/media/migrated/6557d3fcf0984747597a4c.webp)
+![DeeDee team contributed to OMG…Yes!, an Adult Swim Original](/media/posts/6557d3fcf0984747597a4c.webp)
 
 **DeeDee team contributed to** ***OMG…Yes!*****, an Adult Swim Original**
 
@@ -41,7 +41,7 @@ Every international animation project involves multiple roles, from producers an
 
 The **producer or production team** keeps the project moving from a planning and coordination perspective. The **director or creative lead** establishes the creative vision and makes key decisions about the work. The **animation team** then translates that direction into actual animation.
 
-![DeeDee team played a key role in Sunny Side Down, a series by MAKE](/media/migrated/7340472f61d3cf8cfe93d0.webp)
+![DeeDee team played a key role in Sunny Side Down, a series by MAKE](/media/posts/7340472f61d3cf8cfe93d0.webp)
 
 **DeeDee team played a key role in** ***Sunny Side Down*****, a series by MAKE**
 
@@ -53,7 +53,7 @@ This is where the **Animation Supervisor** can play a crucial role.
 
 When teams are separated by geography, language, and production workflows, an Animation Supervisor can become much more than a quality-control role. They act as a bridge between the client's creative vision and the production team bringing it to life.
 
-![DeeDee’s Kiet Doan took on the role of Animation Director for the show](/media/migrated/4fe909d6a399d308895d2d.webp)
+![DeeDee’s Kiet Doan took on the role of Animation Director for the show](/media/posts/4fe909d6a399d308895d2d.webp)
 
 DeeDee’s Kiet Doan took on the role of Animation Director for the show
 
@@ -87,7 +87,7 @@ MAKE highlighted DeeDee's **“commitment to the vision and quality as high as 
 
 These collaborations show how an international production partner can become an extension of an existing creative team, even when the teams are working from different locations.
 
-![DeeDee received positive feedback from the series’ Director](/media/migrated/e3d33e722a09d4f433de2e.webp)
+![DeeDee received positive feedback from the series’ Director](/media/posts/e3d33e722a09d4f433de2e.webp)
 
 DeeDee received positive feedback from the series’ Director
 
@@ -105,7 +105,7 @@ Technical skills are important, but they are only one part of the collaboration.
 
 At DeeDee, international collaboration is not simply about working across borders. It is about building a **shared production language**.
 
-![DeeDee had the opportunity to contribute to A Magnificent Life](/media/migrated/819c1a061d99870b712b57.webp)
+![DeeDee had the opportunity to contribute to A Magnificent Life](/media/posts/819c1a061d99870b712b57.webp)
 
 **DeeDee had the opportunity to contribute to** ***A Magnificent Life*****.**
 
@@ -115,3 +115,4 @@ Seamless international collaboration isn't about removing every difference betwe
 
 As animation continues to move toward increasingly connected and borderless production models, DeeDee is proud to contribute not only as an animation studio, but as a creative partner - helping bring teams, creative visions, and production standards together, wherever they are.
 
+[Contact us!](/en/contact-us/)

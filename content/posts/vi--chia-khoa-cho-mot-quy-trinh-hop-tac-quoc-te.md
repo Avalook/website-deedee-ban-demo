@@ -14,7 +14,7 @@ categories:
 tags: []
 date: '2026-09-25'
 cover:
-  src: /media/migrated/bde4e4c38a4e5193b19aec.webp
+  src: /media/posts/bde4e4c38a4e5193b19aec.webp
   alt: Chìa khóa cho một quy trình hợp tác quốc tế hiệu quả là gì?
 ---
 
@@ -26,7 +26,7 @@ Ngành sản xuất hoạt hình đang ngày càng mang tính toàn cầu. Một
 
 Đây chính là lúc **mô hình sản xuất kết hợp (hybrid production)** phát huy vai trò.
 
-![Đội ngũ DeeDee trong credit của OMG…Yes! – một original series của Adult Swim](/media/migrated/6557d3fcf0984747597a4c.webp)
+![Đội ngũ DeeDee trong credit của OMG…Yes! – một original series của Adult Swim](/media/posts/6557d3fcf0984747597a4c.webp)
 
 **Đội ngũ DeeDee trong credit của** ***OMG…Yes!*** **– một original series của Adult Swim**
 
@@ -40,7 +40,7 @@ Mỗi dự án hoạt hình quốc tế đều có sự tham gia của nhiều v
 
 **Producer hoặc production team** chịu trách nhiệm duy trì tiến độ dự án từ góc độ lập kế hoạch và điều phối. **Director hoặc creative lead** xây dựng tầm nhìn sáng tạo và đưa ra những quyết định quan trọng về tác phẩm. Sau đó, **animation team** chuyển hóa định hướng đó thành hình ảnh chuyển động thực tế.
 
-![Đội ngũ DeeDee tham gia vào series Sunny Side Down của MAKE](/media/migrated/7340472f61d3cf8cfe93d0.webp)
+![Đội ngũ DeeDee tham gia vào series Sunny Side Down của MAKE](/media/posts/7340472f61d3cf8cfe93d0.webp)
 
 **Đội ngũ DeeDee tham gia vào series** ***Sunny Side Down*** **của MAKE**
 
@@ -50,7 +50,7 @@ Nhưng khi các đội ngũ làm việc tại nhiều quốc gia, khác múi gi�
 
 Khi các đội ngũ bị ngăn cách bởi địa lý, ngôn ngữ và quy trình sản xuất, Animation Supervisor không chỉ đơn thuần là người kiểm soát chất lượng. Họ còn đóng vai trò cầu nối giữa tầm nhìn sáng tạo của khách hàng và đội ngũ sản xuất trực tiếp hiện thực hóa tầm nhìn đó.
 
-![DeeDee’s Kiet Doan took on the role of Animation Director for the show](/media/migrated/4fe909d6a399d308895d2d.webp)
+![DeeDee’s Kiet Doan took on the role of Animation Director for the show](/media/posts/4fe909d6a399d308895d2d.webp)
 
 Kiệt
 
@@ -82,7 +82,7 @@ Mối quan hệ này rất quan trọng bởi một production partner hiệu qu
 
 MAKE đánh giá cao **“commitment to the vision and quality as high as the internal team”** của DeeDee – mức độ cam kết với tầm nhìn và chất lượng tương đương với đội ngũ nội bộ.
 
-![DeeDee received positive feedback from the series’ Director](/media/migrated/e3d33e722a09d4f433de2e.webp)
+![DeeDee received positive feedback from the series’ Director](/media/posts/e3d33e722a09d4f433de2e.webp)
 
 DeeDee nhận được những feedback tích cực từ đạo diễn của Sunny Side Down
 
@@ -100,7 +100,7 @@ Kỹ năng chuyên môn là điều quan trọng, nhưng đó chỉ là một ph
 
 Tại DeeDee, hợp tác quốc tế không chỉ đơn giản là làm việc xuyên biên giới. Đó là quá trình xây dựng một **“ngôn ngữ sản xuất chung”**.
 
-![DeeDee had the opportunity to contribute to A Magnificent Life](/media/migrated/819c1a061d99870b712b57.webp)
+![DeeDee had the opportunity to contribute to A Magnificent Life](/media/posts/819c1a061d99870b712b57.webp)
 
 **DeeDee có cơ hội tham gia sản xuất trong phim điện ảnh** ***A Magnificent Life*****.**
 
@@ -110,3 +110,4 @@ Hợp tác quốc tế liền mạch không có nghĩa là xóa bỏ mọi khác
 
 Khi ngành hoạt hình tiếp tục phát triển theo hướng ngày càng kết nối và không bị giới hạn bởi biên giới địa lý, DeeDee tự hào không chỉ là một animation studio, mà còn là một **creative partner** – cùng kết nối đội ngũ, tầm nhìn sáng tạo và tiêu chuẩn sản xuất, dù các bên đang ở bất kỳ đâu.
 
+[Liên hệ DeeDee!](/contact-us/)
