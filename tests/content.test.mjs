@@ -21,6 +21,17 @@ test('every post and project file matches the content schema', () => {
   assert.deepEqual(failures, []);
 });
 
+test('a post saved by Pages CMS with empty optional fields still builds', () => {
+  // Pages CMS writes these when an editor leaves the share image or the update date empty.
+  const [{ data }] = contentFiles('posts');
+  for (const empty of [{ ogImage: {} }, { ogImage: { src: '', alt: '' } }, { ogImage: null }, { updated: '' }]) {
+    const result = schemas.postSchema.safeParse({ ...data, ...empty });
+    assert.ok(result.success, `${JSON.stringify(empty)}: ${result.error?.issues[0]?.message}`);
+    if ('ogImage' in empty) assert.ok(result.data.ogImage == null, 'an empty share image counts as no image');
+  }
+  assert.equal(schemas.postSchema.safeParse({ ...data, ogImage: { src: 'https://x.test/a.jpg', alt: 'a' } }).success, false);
+});
+
 test('every page-text and settings file matches its schema', () => {
   const files = {
     'content/settings/site.yml': schemas.siteSchema,

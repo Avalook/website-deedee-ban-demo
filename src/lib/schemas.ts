@@ -8,7 +8,14 @@ const date = z.union([z.iso.date(), z.date()]).transform((value) => (
 ));
 const localMedia = z.string().regex(/^\/media\/(?!.*(?:\.\.|[?#\\]))[^\s]+$/u, 'Chọn tệp từ thư viện Media (đường dẫn phải bắt đầu bằng /media/)');
 export const image = z.object({ src: localMedia, alt: text });
-const optionalImage = image.nullish();
+// Pages CMS saves an optional image left empty as `{}` (or a blank src): treat that as no image.
+const blank = (value: unknown) => value === undefined || value === null || (typeof value === 'string' && value.trim() === '');
+const optionalImage = z.preprocess(
+  (value) => (value && typeof value === 'object' && blank((value as { src?: unknown }).src) ? undefined : value),
+  image.nullish(),
+);
+// A cleared date field is saved as an empty string.
+const optionalDate = z.preprocess((value) => (blank(value) ? undefined : value), date.nullish());
 const link = z.string().trim().regex(/^(\/|https?:\/\/|mailto:|tel:|#)/u, 'Liên kết phải bắt đầu bằng /, https://, mailto: hoặc tel:');
 const slug = z.string().regex(/^[\p{L}\p{N}][\p{L}\p{N}_-]*$/u, 'Đường dẫn chỉ gồm chữ, số, dấu gạch nối');
 
@@ -28,8 +35,8 @@ const entry = z.object({
   seoDescription: optionalText,
   ogImage: optionalImage,
   cover: image,
-  date: date.nullish(),
-  updated: date.nullish(),
+  date: optionalDate,
+  updated: optionalDate,
   aliases: z.array(z.string()).nullish().transform((value) => value ?? []),
 });
 
