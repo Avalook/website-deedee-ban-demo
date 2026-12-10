@@ -101,6 +101,14 @@ test('.pages.yml gives editors the posts, projects, page texts and settings', ()
   assert.equal(config.components.image.fields.find((field) => field.name === 'alt').required, true);
 });
 
+test('new posts and projects from Pages CMS get the same <lang>--<slug>.md file name as migrated ones', () => {
+  // In Pages CMS {primary} and {slug} mean the title field; {fields.slug} is the slug field.
+  const config = yaml('.pages.yml');
+  for (const name of ['posts', 'projects']) {
+    assert.equal(config.content.find((item) => item.name === name).filename, '{lang}--{fields.slug}.md', name);
+  }
+});
+
 test('.pages.yml uses no YAML anchors or merge keys (Pages CMS marks the whole file Invalid)', () => {
   const text = readFileSync(join(app, '.pages.yml'), 'utf8');
   assert.doesNotMatch(text, /^\s*-?\s*<<:/m, 'use a Pages CMS component instead of "<<: *anchor"');

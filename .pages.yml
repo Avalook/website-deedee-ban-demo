@@ -229,7 +229,7 @@ content:
     type: collection
     path: content/posts
     format: yaml-frontmatter
-    filename: "{year}-{month}-{day}-{hour}-{minute}-{second}-{primary}.md"
+    filename: "{lang}--{fields.slug}.md"
     view:
       fields: [title, lang, status, date]
       primary: title
@@ -274,7 +274,7 @@ content:
     type: collection
     path: content/projects
     format: yaml-frontmatter
-    filename: "{lang}--{primary}.md"
+    filename: "{lang}--{fields.slug}.md"
     view:
       fields: [title, lang, status, categories]
       primary: title
