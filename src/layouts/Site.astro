@@ -1,0 +1,32 @@
+---
+import { withBase, pagePath } from '../lib/urls.mjs';
+
+const { lang, title, description, alternate, noindex } = Astro.props;
+const other = lang === 'vi' ? 'en' : 'vi';
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} | DeeDee Animation Studio</title>
+    {description && <meta name="description" content={description} />}
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+  </head>
+  <body>
+    <header>
+      <a href={withBase(pagePath(lang))}>DeeDee Animation Studio</a>
+      <a href={withBase(alternate ?? pagePath(other))} lang={other} hreflang={other}>
+        {other === 'en' ? 'English' : 'Tiếng Việt'}
+      </a>
+    </header>
+    <main id="main"><slot /></main>
+  </body>
+</html>
+<style is:global>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 1rem/1.6 system-ui, sans-serif; color: #272727; }
+  header { padding: 1rem; display: flex; gap: 1rem; flex-wrap: wrap; justify-content: space-between; background: #f4f4f4; }
+  main { max-width: 860px; margin: auto; padding: 2rem 1.25rem; }
+  img { display: block; max-width: 100%; height: auto; }
+</style>

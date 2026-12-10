@@ -1,0 +1,7 @@
+---
+import EntryPage from '../../../../components/EntryPage.astro';
+import { previewPages } from '../../../../lib/content';
+
+export const getStaticPaths = previewPages;
+---
+<EntryPage {...Astro.props} />

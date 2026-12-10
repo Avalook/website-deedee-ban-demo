@@ -1,0 +1,68 @@
+media:
+  input: public/media
+  output: /media
+  extensions: [webp, avif, jpg, jpeg, png, gif, mp4]
+
+content:
+  - name: posts
+    label: Bài viết
+    type: collection
+    path: content/posts
+    format: yaml-frontmatter
+    filename: "{year}-{month}-{day}-{hour}-{minute}-{second}-{primary}.md"
+    view:
+      fields: [title, lang, status, date]
+      primary: title
+      search: [title, lang, slug, status]
+      sort: [date, lang, status, title]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Tiêu đề, type: string, required: true }
+      - name: lang
+        label: Ngôn ngữ
+        type: select
+        required: true
+        default: vi
+        options:
+          values: [{ value: vi, label: Tiếng Việt }, { value: en, label: English }]
+      - name: slug
+        label: Đường dẫn ngắn
+        type: string
+        required: true
+        description: Dùng chữ thường và dấu gạch nối giữa các từ. Giữ nguyên sau khi xuất bản nếu có thể.
+      - name: status
+        label: Trạng thái
+        type: select
+        required: true
+        default: draft
+        description: "Sau khi lưu Bản nháp hoặc Chờ duyệt và bản dựng chạy xong, mở https://avalook.github.io/website-deedee-ban-demo/preview/posts/<ngôn-ngữ>/<đường-dẫn-ngắn>/ (thay bằng vi hoặc en và đường dẫn của bài). Ai có liên kết đều có thể mở bản xem trước."
+        options:
+          values:
+            - { value: draft, label: Bản nháp }
+            - { value: review, label: Chờ duyệt }
+            - { value: published, label: Đã xuất bản }
+            - { value: hidden, label: Đã ẩn }
+      - name: translation
+        label: Bài dịch liên kết
+        type: reference
+        description: Chọn bài cùng nội dung ở ngôn ngữ kia. Chỉ cần thiết lập ở một bản.
+        options: { collection: posts, value: "{path}", label: "{title} ({lang})", search: "title,lang,slug" }
+      - { name: date, label: Ngày xuất bản, type: date, required: true }
+      - { name: updated, label: Ngày cập nhật, type: date }
+      - { name: description, label: Mô tả ngắn, type: text }
+      - { name: seoTitle, label: Tiêu đề tìm kiếm, type: string, description: Bỏ trống để dùng tiêu đề bài viết. }
+      - { name: seoDescription, label: Mô tả tìm kiếm, type: text, description: Bỏ trống để dùng mô tả ngắn hoặc nội dung bài. }
+      - name: cover
+        label: Ảnh bìa
+        type: object
+        required: true
+        fields:
+          - { name: src, label: Tệp ảnh, type: image, required: true }
+          - { name: alt, label: Mô tả ảnh, type: string, required: true, description: Mô tả ngắn nội dung cho người dùng trình đọc màn hình. }
+      - { name: categories, label: Danh mục, type: string, list: true }
+      - { name: tags, label: Thẻ, type: string, list: true }
+      - name: body
+        label: Nội dung
+        type: rich-text
+        description: Khi chèn ảnh hãy điền mô tả ảnh trong trình biên tập.
+        options: { format: markdown }

@@ -1,0 +1,7 @@
+node_modules/
+.astro/
+dist/
+.test-work/
+.env*
+.DS_Store
+reports/screenshots/

@@ -1,0 +1,17 @@
+---
+import Site from '../layouts/Site.astro';
+import { entryPath, listPublished } from '../lib/content';
+import { withBase } from '../lib/urls.mjs';
+
+const { lang } = Astro.props;
+const posts = await listPublished('posts', lang);
+const title = lang === 'vi' ? 'Tin tức' : 'News';
+---
+<Site lang={lang} title={title}>
+  <h1>{title}</h1>
+  <ul>
+    {posts.map(({ data }) => (
+      <li><a href={withBase(entryPath('posts', data))}>{data.title}</a></li>
+    ))}
+  </ul>
+</Site>
